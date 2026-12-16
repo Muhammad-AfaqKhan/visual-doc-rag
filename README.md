@@ -74,7 +74,7 @@ The demo has two tabs:
 
 ## What broke along the way
 
-Setup took more fixing than the modelling did. An SSL certificate error when downloading the papers, then the Poppler refusing to install until I updated the package list. A torchao version clash that stopped the model from loading until I removed it. Windows Smart App Control blocking PyMuPDF and scikit-learn until I switched it off.
+Setup took more fixing than the modelling did. An SSL certificate error when downloading the papers, then Poppler refusing to install until I updated the package list. A torchao version clash that stopped the model from loading until I removed it. Windows Smart App Control blocking PyMuPDF and scikit-learn until I switched it off.
 
 ## Files
 
