@@ -1,0 +1,62 @@
+[
+ {
+  "q_id": "Q1",
+  "question": "What BLEU score did the Transformer achieve on WMT 2014 English-to-German?",
+  "answer": "NOT IN THESE PAGES. Pages used: 1, 8.",
+  "pages_given": "1706-03762_attention-is-all-you-need.pdf p.8; 1706-03762_attention-is-all-you-need.pdf p.1; 2005-14165_gpt3.pdf p.15"
+ },
+ {
+  "q_id": "Q12",
+  "question": "Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",
+  "answer": "Mixtral 8x7B has 8 experts per layer, uses 13B active parameters per token, and has a total of 47B parameters with 13B being active.\n\nPages used: 1, 4, 8",
+  "pages_given": "2401-04088_mixtral.pdf p.1; 2401-04088_mixtral.pdf p.4; 2401-04088_mixtral.pdf p.8"
+ },
+ {
+  "q_id": "Q13",
+  "question": "How many image-text pairs was CLIP trained on?",
+  "answer": "NOT IN THESE PAGES. Pages used: 26",
+  "pages_given": "2103-00020_clip.pdf p.20; 2103-00020_clip.pdf p.45; 2103-00020_clip.pdf p.26"
+ },
+ {
+  "q_id": "Q14",
+  "question": "How many subjects does the MMLU benchmark cover?",
+  "answer": "NOT IN THESE PAGES. Pages used: 5, 8, 7",
+  "pages_given": "2401-04088_mixtral.pdf p.5; 2305-14314_qlora.pdf p.8; 2302-13971_llama.pdf p.7"
+ },
+ {
+  "q_id": "Q15",
+  "question": "What does DPR stand for, and what are its two encoders?",
+  "answer": "DPR stands for Dense Passage Retriever. Its two encoders are:\n\n1. **Encoder \\( E_Q(\\cdot) \\)**: Maps any text passage to a d-dimensional real-valued vectors.\n2. **Encoder \\( E_P(\\cdot) \\)**: Maps the input question to a d-dimensional real-valued vectors.\n\nPages used: 2004-04906_dpr.pdf",
+  "pages_given": "2004-04906_dpr.pdf p.3; 2005-11401_rag.pdf p.3; 2004-04906_dpr.pdf p.2"
+ },
+ {
+  "q_id": "Q17",
+  "question": "What are BERT's two pretraining tasks?",
+  "answer": "The two pre-training tasks for BERT are:\n\n1. Masked Language Model (MLM)\n2. Next Sentence Prediction (NSP)\n\nPages used: 1, 3, 12",
+  "pages_given": "1810-04805_bert.pdf p.3; 1810-04805_bert.pdf p.12; 1810-04805_bert.pdf p.1"
+ },
+ {
+  "q_id": "Q2",
+  "question": "How many parameters does GPT-3 have?",
+  "answer": "NOT IN THESE PAGES.\n\nPages used: 31, 14, 33",
+  "pages_given": "2005-14165_gpt3.pdf p.31; 2005-14165_gpt3.pdf p.14; 2005-14165_gpt3.pdf p.33"
+ },
+ {
+  "q_id": "Q20",
+  "question": "What did \"Lost in the Middle\" find about document position?",
+  "answer": "The study found that performance degrades significantly when relevant information occurs in the middle of long input contexts, even for explicitly long-context models.\n\nPages used: 1, 2, 3",
+  "pages_given": "2307-03172_lost-in-the-middle.pdf p.1; 2307-03172_lost-in-the-middle.pdf p.3; 2307-03172_lost-in-the-middle.pdf p.2"
+ },
+ {
+  "q_id": "Q6",
+  "question": "How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",
+  "answer": "LLaMA's largest model has 65B parameters and was trained on 1.4T tokens.\n\nPages used: 4, 8",
+  "pages_given": "2302-13971_llama.pdf p.1; 2302-13971_llama.pdf p.8; 2302-13971_llama.pdf p.4"
+ },
+ {
+  "q_id": "Q9",
+  "question": "What range of LoRA ranks did the LoRA paper test, and what did it find?",
+  "answer": "The LoRA paper tested LoRA ranks from 8 to 64. It found that LoRA already performs competitively with a very small rank (more so for {Wq, Wv} than just Wq). The update matrix \u0394W could have a very small \"intrinsic rank\". \n\nPages used: Page 10, Page 26, Page 22",
+  "pages_given": "2106-09685_lora.pdf p.26; 2106-09685_lora.pdf p.10; 2305-14314_qlora.pdf p.22"
+ }
+]

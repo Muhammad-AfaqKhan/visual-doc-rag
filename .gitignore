@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.byaldi/
+docs/
+*.zip
+PROGRESS.md
+project-explained.md

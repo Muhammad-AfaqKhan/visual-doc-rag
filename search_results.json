@@ -1,0 +1,452 @@
+[
+ {
+  "q_id": "Q1",
+  "question": "What BLEU score did the Transformer achieve on WMT 2014 English-to-German?",
+  "rank": 1,
+  "doc_id": 1,
+  "file": "1706-03762_attention-is-all-you-need.pdf",
+  "page": 8,
+  "score": 22.88
+ },
+ {
+  "q_id": "Q1",
+  "question": "What BLEU score did the Transformer achieve on WMT 2014 English-to-German?",
+  "rank": 2,
+  "doc_id": 1,
+  "file": "1706-03762_attention-is-all-you-need.pdf",
+  "page": 1,
+  "score": 22.38
+ },
+ {
+  "q_id": "Q1",
+  "question": "What BLEU score did the Transformer achieve on WMT 2014 English-to-German?",
+  "rank": 3,
+  "doc_id": 5,
+  "file": "2005-14165_gpt3.pdf",
+  "page": 15,
+  "score": 20.12
+ },
+ {
+  "q_id": "Q1",
+  "question": "What BLEU score did the Transformer achieve on WMT 2014 English-to-German?",
+  "rank": 4,
+  "doc_id": 1,
+  "file": "1706-03762_attention-is-all-you-need.pdf",
+  "page": 10,
+  "score": 19.62
+ },
+ {
+  "q_id": "Q1",
+  "question": "What BLEU score did the Transformer achieve on WMT 2014 English-to-German?",
+  "rank": 5,
+  "doc_id": 11,
+  "file": "2203-02155_instructgpt.pdf",
+  "page": 49,
+  "score": 19.25
+ },
+ {
+  "q_id": "Q2",
+  "question": "How many parameters does GPT-3 have?",
+  "rank": 1,
+  "doc_id": 5,
+  "file": "2005-14165_gpt3.pdf",
+  "page": 31,
+  "score": 16.0
+ },
+ {
+  "q_id": "Q2",
+  "question": "How many parameters does GPT-3 have?",
+  "rank": 2,
+  "doc_id": 5,
+  "file": "2005-14165_gpt3.pdf",
+  "page": 14,
+  "score": 15.75
+ },
+ {
+  "q_id": "Q2",
+  "question": "How many parameters does GPT-3 have?",
+  "rank": 3,
+  "doc_id": 5,
+  "file": "2005-14165_gpt3.pdf",
+  "page": 33,
+  "score": 15.75
+ },
+ {
+  "q_id": "Q2",
+  "question": "How many parameters does GPT-3 have?",
+  "rank": 4,
+  "doc_id": 9,
+  "file": "2106-09685_lora.pdf",
+  "page": 8,
+  "score": 15.56
+ },
+ {
+  "q_id": "Q2",
+  "question": "How many parameters does GPT-3 have?",
+  "rank": 5,
+  "doc_id": 5,
+  "file": "2005-14165_gpt3.pdf",
+  "page": 5,
+  "score": 15.5
+ },
+ {
+  "q_id": "Q6",
+  "question": "How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",
+  "rank": 1,
+  "doc_id": 15,
+  "file": "2302-13971_llama.pdf",
+  "page": 1,
+  "score": 22.25
+ },
+ {
+  "q_id": "Q6",
+  "question": "How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",
+  "rank": 2,
+  "doc_id": 15,
+  "file": "2302-13971_llama.pdf",
+  "page": 8,
+  "score": 22.25
+ },
+ {
+  "q_id": "Q6",
+  "question": "How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",
+  "rank": 3,
+  "doc_id": 15,
+  "file": "2302-13971_llama.pdf",
+  "page": 4,
+  "score": 22.0
+ },
+ {
+  "q_id": "Q6",
+  "question": "How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",
+  "rank": 4,
+  "doc_id": 15,
+  "file": "2302-13971_llama.pdf",
+  "page": 6,
+  "score": 22.0
+ },
+ {
+  "q_id": "Q6",
+  "question": "How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",
+  "rank": 5,
+  "doc_id": 15,
+  "file": "2302-13971_llama.pdf",
+  "page": 3,
+  "score": 21.88
+ },
+ {
+  "q_id": "Q9",
+  "question": "What range of LoRA ranks did the LoRA paper test, and what did it find?",
+  "rank": 1,
+  "doc_id": 9,
+  "file": "2106-09685_lora.pdf",
+  "page": 26,
+  "score": 18.88
+ },
+ {
+  "q_id": "Q9",
+  "question": "What range of LoRA ranks did the LoRA paper test, and what did it find?",
+  "rank": 2,
+  "doc_id": 9,
+  "file": "2106-09685_lora.pdf",
+  "page": 10,
+  "score": 18.88
+ },
+ {
+  "q_id": "Q9",
+  "question": "What range of LoRA ranks did the LoRA paper test, and what did it find?",
+  "rank": 3,
+  "doc_id": 16,
+  "file": "2305-14314_qlora.pdf",
+  "page": 22,
+  "score": 18.38
+ },
+ {
+  "q_id": "Q9",
+  "question": "What range of LoRA ranks did the LoRA paper test, and what did it find?",
+  "rank": 4,
+  "doc_id": 9,
+  "file": "2106-09685_lora.pdf",
+  "page": 5,
+  "score": 18.12
+ },
+ {
+  "q_id": "Q9",
+  "question": "What range of LoRA ranks did the LoRA paper test, and what did it find?",
+  "rank": 5,
+  "doc_id": 9,
+  "file": "2106-09685_lora.pdf",
+  "page": 24,
+  "score": 18.12
+ },
+ {
+  "q_id": "Q12",
+  "question": "Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",
+  "rank": 1,
+  "doc_id": 20,
+  "file": "2401-04088_mixtral.pdf",
+  "page": 1,
+  "score": 24.25
+ },
+ {
+  "q_id": "Q12",
+  "question": "Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",
+  "rank": 2,
+  "doc_id": 20,
+  "file": "2401-04088_mixtral.pdf",
+  "page": 4,
+  "score": 22.75
+ },
+ {
+  "q_id": "Q12",
+  "question": "Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",
+  "rank": 3,
+  "doc_id": 20,
+  "file": "2401-04088_mixtral.pdf",
+  "page": 8,
+  "score": 22.5
+ },
+ {
+  "q_id": "Q12",
+  "question": "Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",
+  "rank": 4,
+  "doc_id": 20,
+  "file": "2401-04088_mixtral.pdf",
+  "page": 2,
+  "score": 22.25
+ },
+ {
+  "q_id": "Q12",
+  "question": "Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",
+  "rank": 5,
+  "doc_id": 20,
+  "file": "2401-04088_mixtral.pdf",
+  "page": 3,
+  "score": 21.5
+ },
+ {
+  "q_id": "Q13",
+  "question": "How many image-text pairs was CLIP trained on?",
+  "rank": 1,
+  "doc_id": 8,
+  "file": "2103-00020_clip.pdf",
+  "page": 20,
+  "score": 15.19
+ },
+ {
+  "q_id": "Q13",
+  "question": "How many image-text pairs was CLIP trained on?",
+  "rank": 2,
+  "doc_id": 8,
+  "file": "2103-00020_clip.pdf",
+  "page": 45,
+  "score": 14.31
+ },
+ {
+  "q_id": "Q13",
+  "question": "How many image-text pairs was CLIP trained on?",
+  "rank": 3,
+  "doc_id": 8,
+  "file": "2103-00020_clip.pdf",
+  "page": 26,
+  "score": 14.12
+ },
+ {
+  "q_id": "Q13",
+  "question": "How many image-text pairs was CLIP trained on?",
+  "rank": 4,
+  "doc_id": 8,
+  "file": "2103-00020_clip.pdf",
+  "page": 7,
+  "score": 13.94
+ },
+ {
+  "q_id": "Q13",
+  "question": "How many image-text pairs was CLIP trained on?",
+  "rank": 5,
+  "doc_id": 21,
+  "file": "2407-01449_colpali.pdf",
+  "page": 22,
+  "score": 13.81
+ },
+ {
+  "q_id": "Q14",
+  "question": "How many subjects does the MMLU benchmark cover?",
+  "rank": 1,
+  "doc_id": 20,
+  "file": "2401-04088_mixtral.pdf",
+  "page": 5,
+  "score": 13.5
+ },
+ {
+  "q_id": "Q14",
+  "question": "How many subjects does the MMLU benchmark cover?",
+  "rank": 2,
+  "doc_id": 16,
+  "file": "2305-14314_qlora.pdf",
+  "page": 8,
+  "score": 13.44
+ },
+ {
+  "q_id": "Q14",
+  "question": "How many subjects does the MMLU benchmark cover?",
+  "rank": 3,
+  "doc_id": 15,
+  "file": "2302-13971_llama.pdf",
+  "page": 7,
+  "score": 13.19
+ },
+ {
+  "q_id": "Q14",
+  "question": "How many subjects does the MMLU benchmark cover?",
+  "rank": 4,
+  "doc_id": 15,
+  "file": "2302-13971_llama.pdf",
+  "page": 18,
+  "score": 12.94
+ },
+ {
+  "q_id": "Q14",
+  "question": "How many subjects does the MMLU benchmark cover?",
+  "rank": 5,
+  "doc_id": 13,
+  "file": "2210-11416_flan.pdf",
+  "page": 7,
+  "score": 12.94
+ },
+ {
+  "q_id": "Q15",
+  "question": "What does DPR stand for, and what are its two encoders?",
+  "rank": 1,
+  "doc_id": 3,
+  "file": "2004-04906_dpr.pdf",
+  "page": 3,
+  "score": 18.88
+ },
+ {
+  "q_id": "Q15",
+  "question": "What does DPR stand for, and what are its two encoders?",
+  "rank": 2,
+  "doc_id": 4,
+  "file": "2005-11401_rag.pdf",
+  "page": 3,
+  "score": 18.12
+ },
+ {
+  "q_id": "Q15",
+  "question": "What does DPR stand for, and what are its two encoders?",
+  "rank": 3,
+  "doc_id": 3,
+  "file": "2004-04906_dpr.pdf",
+  "page": 2,
+  "score": 17.88
+ },
+ {
+  "q_id": "Q15",
+  "question": "What does DPR stand for, and what are its two encoders?",
+  "rank": 4,
+  "doc_id": 3,
+  "file": "2004-04906_dpr.pdf",
+  "page": 5,
+  "score": 16.25
+ },
+ {
+  "q_id": "Q15",
+  "question": "What does DPR stand for, and what are its two encoders?",
+  "rank": 5,
+  "doc_id": 3,
+  "file": "2004-04906_dpr.pdf",
+  "page": 13,
+  "score": 16.12
+ },
+ {
+  "q_id": "Q17",
+  "question": "What are BERT's two pretraining tasks?",
+  "rank": 1,
+  "doc_id": 2,
+  "file": "1810-04805_bert.pdf",
+  "page": 3,
+  "score": 15.56
+ },
+ {
+  "q_id": "Q17",
+  "question": "What are BERT's two pretraining tasks?",
+  "rank": 2,
+  "doc_id": 2,
+  "file": "1810-04805_bert.pdf",
+  "page": 12,
+  "score": 15.56
+ },
+ {
+  "q_id": "Q17",
+  "question": "What are BERT's two pretraining tasks?",
+  "rank": 3,
+  "doc_id": 2,
+  "file": "1810-04805_bert.pdf",
+  "page": 1,
+  "score": 15.44
+ },
+ {
+  "q_id": "Q17",
+  "question": "What are BERT's two pretraining tasks?",
+  "rank": 4,
+  "doc_id": 2,
+  "file": "1810-04805_bert.pdf",
+  "page": 5,
+  "score": 14.75
+ },
+ {
+  "q_id": "Q17",
+  "question": "What are BERT's two pretraining tasks?",
+  "rank": 5,
+  "doc_id": 2,
+  "file": "1810-04805_bert.pdf",
+  "page": 13,
+  "score": 14.75
+ },
+ {
+  "q_id": "Q20",
+  "question": "What did \"Lost in the Middle\" find about document position?",
+  "rank": 1,
+  "doc_id": 18,
+  "file": "2307-03172_lost-in-the-middle.pdf",
+  "page": 1,
+  "score": 15.12
+ },
+ {
+  "q_id": "Q20",
+  "question": "What did \"Lost in the Middle\" find about document position?",
+  "rank": 2,
+  "doc_id": 18,
+  "file": "2307-03172_lost-in-the-middle.pdf",
+  "page": 3,
+  "score": 12.56
+ },
+ {
+  "q_id": "Q20",
+  "question": "What did \"Lost in the Middle\" find about document position?",
+  "rank": 3,
+  "doc_id": 18,
+  "file": "2307-03172_lost-in-the-middle.pdf",
+  "page": 2,
+  "score": 10.44
+ },
+ {
+  "q_id": "Q20",
+  "question": "What did \"Lost in the Middle\" find about document position?",
+  "rank": 4,
+  "doc_id": 18,
+  "file": "2307-03172_lost-in-the-middle.pdf",
+  "page": 9,
+  "score": 10.12
+ },
+ {
+  "q_id": "Q20",
+  "question": "What did \"Lost in the Middle\" find about document position?",
+  "rank": 5,
+  "doc_id": 4,
+  "file": "2005-11401_rag.pdf",
+  "page": 7,
+  "score": 10.12
+ }
+]

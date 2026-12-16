@@ -1,0 +1,51 @@
+q_id,question,rank,doc_id,file,page,score
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,1,1,1706-03762_attention-is-all-you-need.pdf,8,0.1985
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,2,1,1706-03762_attention-is-all-you-need.pdf,1,0.1646
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,3,1,1706-03762_attention-is-all-you-need.pdf,10,0.1251
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,4,1,1706-03762_attention-is-all-you-need.pdf,7,0.1085
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,5,5,2005-14165_gpt3.pdf,15,0.0695
+Q2,How many parameters does GPT-3 have?,1,4,2005-11401_rag.pdf,19,0.0829
+Q2,How many parameters does GPT-3 have?,2,11,2203-02155_instructgpt.pdf,3,0.0625
+Q2,How many parameters does GPT-3 have?,3,9,2106-09685_lora.pdf,8,0.0523
+Q2,How many parameters does GPT-3 have?,4,6,2009-03300_mmlu.pdf,6,0.0515
+Q2,How many parameters does GPT-3 have?,5,11,2203-02155_instructgpt.pdf,11,0.0505
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",1,4,2005-11401_rag.pdf,19,0.0539
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",2,15,2302-13971_llama.pdf,1,0.0525
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",3,18,2307-03172_lost-in-the-middle.pdf,16,0.0495
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",4,20,2401-04088_mixtral.pdf,4,0.0453
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",5,15,2302-13971_llama.pdf,3,0.0446
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",1,16,2305-14314_qlora.pdf,22,0.0527
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",2,9,2106-09685_lora.pdf,21,0.0517
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",3,16,2305-14314_qlora.pdf,3,0.0487
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",4,9,2106-09685_lora.pdf,20,0.0476
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",5,16,2305-14314_qlora.pdf,7,0.0451
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",1,20,2401-04088_mixtral.pdf,1,0.1754
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",2,20,2401-04088_mixtral.pdf,4,0.1748
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",3,20,2401-04088_mixtral.pdf,8,0.1452
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",4,20,2401-04088_mixtral.pdf,2,0.1393
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",5,20,2401-04088_mixtral.pdf,5,0.094
+Q13,How many image-text pairs was CLIP trained on?,1,8,2103-00020_clip.pdf,4,0.1449
+Q13,How many image-text pairs was CLIP trained on?,2,8,2103-00020_clip.pdf,26,0.0832
+Q13,How many image-text pairs was CLIP trained on?,3,8,2103-00020_clip.pdf,20,0.0815
+Q13,How many image-text pairs was CLIP trained on?,4,8,2103-00020_clip.pdf,3,0.0792
+Q13,How many image-text pairs was CLIP trained on?,5,21,2407-01449_colpali.pdf,22,0.0787
+Q14,How many subjects does the MMLU benchmark cover?,1,6,2009-03300_mmlu.pdf,4,0.0585
+Q14,How many subjects does the MMLU benchmark cover?,2,6,2009-03300_mmlu.pdf,3,0.0548
+Q14,How many subjects does the MMLU benchmark cover?,3,6,2009-03300_mmlu.pdf,2,0.0542
+Q14,How many subjects does the MMLU benchmark cover?,4,13,2210-11416_flan.pdf,7,0.0531
+Q14,How many subjects does the MMLU benchmark cover?,5,6,2009-03300_mmlu.pdf,1,0.0511
+Q15,"What does DPR stand for, and what are its two encoders?",1,3,2004-04906_dpr.pdf,5,0.0651
+Q15,"What does DPR stand for, and what are its two encoders?",2,21,2407-01449_colpali.pdf,25,0.0602
+Q15,"What does DPR stand for, and what are its two encoders?",3,3,2004-04906_dpr.pdf,9,0.0564
+Q15,"What does DPR stand for, and what are its two encoders?",4,3,2004-04906_dpr.pdf,8,0.052
+Q15,"What does DPR stand for, and what are its two encoders?",5,3,2004-04906_dpr.pdf,3,0.0498
+Q17,What are BERT's two pretraining tasks?,1,3,2004-04906_dpr.pdf,8,0.0528
+Q17,What are BERT's two pretraining tasks?,2,6,2009-03300_mmlu.pdf,12,0.0513
+Q17,What are BERT's two pretraining tasks?,3,2,1810-04805_bert.pdf,3,0.0435
+Q17,What are BERT's two pretraining tasks?,4,6,2009-03300_mmlu.pdf,2,0.0418
+Q17,What are BERT's two pretraining tasks?,5,21,2407-01449_colpali.pdf,23,0.0354
+Q20,"What did ""Lost in the Middle"" find about document position?",1,18,2307-03172_lost-in-the-middle.pdf,1,0.0936
+Q20,"What did ""Lost in the Middle"" find about document position?",2,18,2307-03172_lost-in-the-middle.pdf,3,0.0869
+Q20,"What did ""Lost in the Middle"" find about document position?",3,18,2307-03172_lost-in-the-middle.pdf,15,0.0683
+Q20,"What did ""Lost in the Middle"" find about document position?",4,18,2307-03172_lost-in-the-middle.pdf,2,0.0628
+Q20,"What did ""Lost in the Middle"" find about document position?",5,18,2307-03172_lost-in-the-middle.pdf,5,0.062

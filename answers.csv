@@ -1,0 +1,31 @@
+q_id,question,answer,pages_given
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,"NOT IN THESE PAGES. Pages used: 1, 8.",1706-03762_attention-is-all-you-need.pdf p.8; 1706-03762_attention-is-all-you-need.pdf p.1; 2005-14165_gpt3.pdf p.15
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?","Mixtral 8x7B has 8 experts per layer, uses 13B active parameters per token, and has a total of 47B parameters with 13B being active.
+
+Pages used: 1, 4, 8",2401-04088_mixtral.pdf p.1; 2401-04088_mixtral.pdf p.4; 2401-04088_mixtral.pdf p.8
+Q13,How many image-text pairs was CLIP trained on?,NOT IN THESE PAGES. Pages used: 26,2103-00020_clip.pdf p.20; 2103-00020_clip.pdf p.45; 2103-00020_clip.pdf p.26
+Q14,How many subjects does the MMLU benchmark cover?,"NOT IN THESE PAGES. Pages used: 5, 8, 7",2401-04088_mixtral.pdf p.5; 2305-14314_qlora.pdf p.8; 2302-13971_llama.pdf p.7
+Q15,"What does DPR stand for, and what are its two encoders?","DPR stands for Dense Passage Retriever. Its two encoders are:
+
+1. **Encoder \( E_Q(\cdot) \)**: Maps any text passage to a d-dimensional real-valued vectors.
+2. **Encoder \( E_P(\cdot) \)**: Maps the input question to a d-dimensional real-valued vectors.
+
+Pages used: 2004-04906_dpr.pdf",2004-04906_dpr.pdf p.3; 2005-11401_rag.pdf p.3; 2004-04906_dpr.pdf p.2
+Q17,What are BERT's two pretraining tasks?,"The two pre-training tasks for BERT are:
+
+1. Masked Language Model (MLM)
+2. Next Sentence Prediction (NSP)
+
+Pages used: 1, 3, 12",1810-04805_bert.pdf p.3; 1810-04805_bert.pdf p.12; 1810-04805_bert.pdf p.1
+Q2,How many parameters does GPT-3 have?,"NOT IN THESE PAGES.
+
+Pages used: 31, 14, 33",2005-14165_gpt3.pdf p.31; 2005-14165_gpt3.pdf p.14; 2005-14165_gpt3.pdf p.33
+Q20,"What did ""Lost in the Middle"" find about document position?","The study found that performance degrades significantly when relevant information occurs in the middle of long input contexts, even for explicitly long-context models.
+
+Pages used: 1, 2, 3",2307-03172_lost-in-the-middle.pdf p.1; 2307-03172_lost-in-the-middle.pdf p.3; 2307-03172_lost-in-the-middle.pdf p.2
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?","LLaMA's largest model has 65B parameters and was trained on 1.4T tokens.
+
+Pages used: 4, 8",2302-13971_llama.pdf p.1; 2302-13971_llama.pdf p.8; 2302-13971_llama.pdf p.4
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?","The LoRA paper tested LoRA ranks from 8 to 64. It found that LoRA already performs competitively with a very small rank (more so for {Wq, Wv} than just Wq). The update matrix ΔW could have a very small ""intrinsic rank"". 
+
+Pages used: Page 10, Page 26, Page 22",2106-09685_lora.pdf p.26; 2106-09685_lora.pdf p.10; 2305-14314_qlora.pdf p.22
