@@ -18,88 +18,177 @@ import streamlit as st
 
 st.set_page_config(page_title="Visual Document RAG", layout="wide")
 
-# plain, quiet styling - off-white background, slate text, one muted blue accent.
+# "reading room" styling: warm paper ground, ink text, a serif for headings
+# and quoted answers, a humanist sans for controls, one viridian accent, and
+# hairline rules instead of card shadows.
 st.markdown(
     """
     <style>
-      .stApp { background-color: #fafaf8; color: #2b2f33; }
-      h1, h2, h3 { color: #2b2f33; }
-      .answer-box { background: #ffffff; border: 1px solid #ddd8cf;
-                    border-left: 4px solid #1e50a2; padding: 12px 16px;
-                    border-radius: 4px; white-space: pre-wrap; }
-      .small-note { color: #6b7280; font-size: 0.85rem; }
+      :root {
+        --paper: #F6F3EC; --surface: #FCFAF4; --ink: #1B1A17;
+        --muted: #6B675E; --rule: #DCD6C8; --accent: #14664F;
+        --cover: #16211D; --cover-ink: #EDEAE0; --cover-muted: #A9B3A6;
+        --serif: "Palatino Linotype", Palatino, "Iowan Old Style", Georgia, serif;
+        --sans: "Segoe UI", "Source Sans 3", system-ui, -apple-system, sans-serif;
+      }
 
-      /* smooth rounded boxes for the header and the fixed notes */
-      .header-box { background: #ffffff; border: 1px solid #d7dee8;
-                    border-radius: 14px; padding: 22px 26px 8px 26px;
-                    margin-bottom: 18px; }
-      .header-box h1 { margin: 0 0 10px 0; }
-      .note-box { background: #ffffff; border: 1px solid #d7dee8;
-                  border-radius: 14px; padding: 14px 18px;
-                  margin-top: 52px; color: #4b5563; font-size: 0.9rem; }
-      .note-box .note-heading { color: #1e50a2; font-weight: 700;
-                                margin-bottom: 6px; }
+      .stApp { background-color: var(--paper); color: var(--ink);
+               font-family: var(--sans); }
+      .block-container { max-width: 1180px; padding-top: 2.2rem; }
+      h1, h2, h3, [data-testid="stSubheader"],
+      [data-testid="stMarkdownContainer"] h2,
+      [data-testid="stMarkdownContainer"] h3 {
+        font-family: var(--serif); color: var(--ink);
+        letter-spacing: -0.01em; }
+      [data-testid="stMarkdownContainer"] h2 {
+        font-size: 1.18rem; font-weight: 600;
+        padding-bottom: 0.35rem; border-bottom: 1px solid var(--rule); }
 
-      /* dropdown + text input: white box, grey-blue border, dark text.
-         Broad selectors: Streamlit renamed its internal markup, so cover
-         both the old baseweb names and the current test ids. */
+      /* the title page: a dark cover with a serif title and a lead line */
+      .header-box { background: var(--cover); color: var(--cover-ink);
+                    border-radius: 2px; padding: 34px 38px 28px 38px;
+                    margin-bottom: 22px; }
+      .header-box h1 { margin: 0 0 12px 0; color: var(--cover-ink);
+                       font-family: var(--serif); font-weight: 500;
+                       font-size: 2.3rem; letter-spacing: -0.015em; }
+      .header-box .lead { font-size: 1.02rem; line-height: 1.55;
+                          max-width: 62ch; margin: 0 0 12px 0;
+                          color: var(--cover-ink); }
+      .header-box .detail { font-size: 0.88rem; line-height: 1.55;
+                            color: var(--cover-muted); max-width: 72ch;
+                            margin: 0; }
+
+      /* a quoted answer: paper surface, serif, a hairline rule on the left */
+      .answer-box { background: var(--surface); border: 1px solid var(--rule);
+                    border-left: 2px solid var(--accent);
+                    padding: 14px 18px; border-radius: 2px;
+                    font-family: var(--serif); font-size: 0.98rem;
+                    line-height: 1.6; white-space: pre-wrap; }
+      .small-note { color: var(--muted); font-size: 0.83rem;
+                    line-height: 1.5; }
+
+      /* notes read as marginalia above a rule, not as cards */
+      .note-box { color: var(--muted); font-size: 0.88rem; line-height: 1.6;
+                  border-top: 1px solid var(--rule); padding: 12px 2px 0 2px;
+                  margin-top: 40px; }
+      .note-box .note-heading { color: var(--ink); font-family: var(--serif);
+                                font-weight: 600; margin-bottom: 6px; }
+
+      /* ranked-page index: rank and score in tabular columns */
+      .page-index { margin: 4px 0 10px 0; border-top: 1px solid var(--rule); }
+      .page-index .row { display: flex; align-items: baseline; gap: 12px;
+                         padding: 7px 2px; border-bottom: 1px solid var(--rule);
+                         font-size: 0.9rem; }
+      .page-index .rank { width: 1.8em; color: var(--muted);
+                          font-variant-numeric: tabular-nums; }
+      .page-index .file { flex: 1; min-width: 0; overflow: hidden;
+                          text-overflow: ellipsis; white-space: nowrap; }
+      .page-index .page { color: var(--muted);
+                          font-variant-numeric: tabular-nums; }
+      .page-index .score { width: 5.5em; text-align: right;
+                           color: var(--accent);
+                           font-variant-numeric: tabular-nums; }
+
+      /* page thumbnails as plates: thin edge, quiet caption */
+      [data-testid="stImage"] img { border: 1px solid var(--rule);
+                                   border-radius: 2px;
+                                   background: var(--surface); }
+      [data-testid="stImageCaption"],
+      [data-testid="stImage"] [data-testid="stMarkdownContainer"] p {
+        font-size: 0.8rem; color: var(--muted); }
+
+      /* dropdown + text input: warm surface, hairline border, ink text.
+         Streamlit has changed this markup more than once, so cover the
+         current widgets (root elements, role=group) and the older baseweb
+         names. */
+      [data-testid="stSelectboxRootElement"],
+      [data-testid="stTextInputRootElement"],
+      [data-testid="stSelectbox"] [role="group"],
       div[data-baseweb="select"] > div,
-      [data-testid="stSelectbox"] div[data-baseweb="select"] > div {
-        background-color: #ffffff !important; border-color: #b9cbe4 !important;
-        color: #2b2f33 !important; }
+      [data-testid="stSelectbox"] div[data-baseweb="select"] > div,
       div[data-baseweb="input"],
       [data-testid="stTextInput"] div[data-baseweb="input"] {
-        background-color: #ffffff !important; border-color: #b9cbe4 !important; }
-      div[data-baseweb="input"] input,
-      [data-testid="stTextInput"] input {
-        background-color: #ffffff !important; color: #2b2f33 !important;
-        caret-color: #1e50a2; }
-      div[data-baseweb="input"] input::placeholder,
-      [data-testid="stTextInput"] input::placeholder {
-        color: #8a94a0 !important; opacity: 1; }
+        background-color: var(--surface) !important;
+        border: 1px solid var(--rule) !important;
+        border-radius: 2px !important; color: var(--ink) !important; }
+      [data-testid="stSelectboxRootElement"]:focus-within,
+      [data-testid="stTextInputRootElement"]:focus-within {
+        border-color: var(--accent) !important; }
+      [data-testid="stSelectbox"] svg { fill: var(--muted); }
+      div[data-baseweb="popover"] li { font-family: var(--sans); }
+      [data-testid="stTextInput"] input,
+      div[data-baseweb="input"] input {
+        background-color: var(--surface) !important; color: var(--ink) !important;
+        caret-color: var(--accent); }
+      [data-testid="stTextInput"] input::placeholder,
+      div[data-baseweb="input"] input::placeholder {
+        color: #9A958A !important; opacity: 1; }
+      [data-testid="stWidgetLabel"] p { color: var(--ink);
+                                       font-size: 0.9rem; }
 
-      /* tabs: both labels always visible - grey inactive, blue active.
+      /* tabs: serif labels, hairline, ink for active.
          The label text sits in a <p> inside the button, so colour that too. */
       .stTabs [role="tab"], .stTabs [role="tab"] p,
       .stTabs button[data-baseweb="tab"],
       .stTabs button[data-baseweb="tab"] p {
-        color: #6b7280 !important; }
+        font-family: var(--serif); font-size: 1rem;
+        color: var(--muted) !important; }
       .stTabs [role="tab"]:hover, .stTabs [role="tab"]:hover p {
-        color: #2b2f33 !important; }
+        color: var(--ink) !important; }
       .stTabs [role="tab"][aria-selected="true"],
       .stTabs [role="tab"][aria-selected="true"] p {
-        color: #1e50a2 !important; }
+        color: var(--ink) !important; }
       .stTabs [data-baseweb="tab-highlight"] {
-        background-color: #1e50a2 !important; }
+        background-color: var(--accent) !important; }
       .stTabs [data-baseweb="tab-border"] {
-        background-color: #ddd8cf !important; }
+        background-color: var(--rule) !important; }
 
-      /* suggestion buttons: quiet white chips with a grey-blue edge */
+      /* suggestion buttons: quiet chips with a hairline edge */
       [data-testid="stButton"] button {
-        background-color: #ffffff; color: #2b2f33;
-        border: 1px solid #b9cbe4; }
+        background-color: var(--surface); color: var(--ink);
+        border: 1px solid var(--rule); border-radius: 2px;
+        font-family: var(--sans); font-size: 0.86rem;
+        transition: border-color 120ms ease, color 120ms ease; }
       [data-testid="stButton"] button:hover {
-        border-color: #1e50a2; color: #1e50a2; }
+        border-color: var(--accent); color: var(--accent); }
 
       /* no "Press Enter to apply" hint - the Search button says it */
       [data-testid="InputInstructions"] { display: none; }
       .stFormSubmitButton button,
       [data-testid="stFormSubmitButton"] button {
-        background-color: #1e50a2; color: #ffffff; border: none; }
+        background-color: var(--accent); color: #FFFFFF; border: none;
+        border-radius: 2px; font-family: var(--sans); }
       .stFormSubmitButton button:hover,
       [data-testid="stFormSubmitButton"] button:hover {
-        background-color: #173d7a; color: #ffffff; }
+        background-color: #0E4C3A; color: #FFFFFF; }
 
-      /* loading spinner: visible blue on the light background */
-      [data-testid="stSpinner"], .stSpinner { color: #2b2f33; }
+      /* loading spinner: visible accent on the paper background */
+      [data-testid="stSpinner"], .stSpinner { color: var(--ink); }
       [data-testid="stSpinner"] > div, .stSpinner > div {
-        border-top-color: #1e50a2 !important; }
+        border-top-color: var(--accent) !important; }
+
+      /* keyboard focus stays visible on every control */
+      button:focus-visible, input:focus-visible,
+      [role="tab"]:focus-visible {
+        outline: 2px solid var(--accent); outline-offset: 2px; }
     </style>
     """,
     unsafe_allow_html=True,
 )
 
 BASE = Path(__file__).parent
+
+
+def page_index_html(rows):
+    # rows: (rank, file, page, score) - a ranked list as a ruled index table.
+    from html import escape
+    lines = "".join(
+        f'<div class="row"><span class="rank">{rank}</span>'
+        f'<span class="file">{escape(str(file))}</span>'
+        f'<span class="page">p.{escape(str(page))}</span>'
+        f'<span class="score">{escape(str(score))}</span></div>'
+        for rank, file, page, score in rows)
+    return f'<div class="page-index">{lines}</div>'
 
 
 def load_rows(name):
@@ -142,10 +231,11 @@ st.markdown(
     """
     <div class="header-box">
       <h1>Visual Document RAG</h1>
-      <p>Search 22 ML papers (672 pages) <b>by page image</b> instead of
-      extracted text — ColPali embeddings via byaldi — then a vision model
-      answers from the top pages, citing them. Evaluated against a TF-IDF
-      text baseline on 10 questions.</p>
+      <p class="lead">Search a library of machine learning papers by what
+      the page looks like, not by the text extracted from it.</p>
+      <p class="detail">ColPali embeddings via byaldi over 22 papers
+      (672 pages); a vision model answers from the top pages and cites
+      them. Evaluated against a TF-IDF text baseline on 10 questions.</p>
     </div>
     """,
     unsafe_allow_html=True,
@@ -160,7 +250,7 @@ with tab_eval:
     question = dict(questions)[qid]
     st.markdown(f"**{question}**")
 
-    col_vis, col_text = st.columns(2)
+    col_vis, col_text = st.columns([3, 2], gap="large")
 
     with col_vis:
         st.subheader("Visual system (ColPali + Qwen2.5-VL)")
@@ -177,8 +267,11 @@ with tab_eval:
 
     with col_text:
         st.subheader("Text baseline (TF-IDF) — top 5 pages")
-        for r in baseline[qid]:
-            st.write(f'#{r["rank"]} — {r["file"]} p.{r["page"]} (score {r["score"]})')
+        st.markdown(
+            page_index_html(
+                [(r["rank"], r["file"], r["page"], r["score"])
+                 for r in baseline[qid]]),
+            unsafe_allow_html=True)
         st.markdown(
             '<div class="note-box">'
             '<div class="note-heading">What the numbers say</div>'
@@ -262,8 +355,11 @@ with tab_live:
                 + " — ignored. TF-IDF matches exact words, so spelling "
                   "matters; punctuation like ? does not.</p>",
                 unsafe_allow_html=True)
-        for rank, (file, page, score) in enumerate(live["top"], start=1):
-            st.write(f"#{rank} — {file} p.{page} (score {score})")
+        st.markdown(
+            page_index_html([(rank, file, page, score)
+                             for rank, (file, page, score)
+                             in enumerate(live["top"], start=1)]),
+            unsafe_allow_html=True)
         for rank, (file, page, score) in enumerate(live["top"][:3], start=1):
             st.image(page_image(file, page),
                      caption=f"#{rank} — {file} p.{page}",
