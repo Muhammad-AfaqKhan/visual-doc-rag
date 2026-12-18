@@ -1,0 +1,501 @@
+q_id,question,rank,doc_id,file,page,score
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,1,1,1706-03762_attention-is-all-you-need.pdf,8,22.875
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,2,1,1706-03762_attention-is-all-you-need.pdf,1,22.375
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,3,5,2005-14165_gpt3.pdf,15,20.125
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,4,1,1706-03762_attention-is-all-you-need.pdf,10,19.625
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,5,11,2203-02155_instructgpt.pdf,49,19.25
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,6,1,1706-03762_attention-is-all-you-need.pdf,9,18.875
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,7,1,1706-03762_attention-is-all-you-need.pdf,7,16.75
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,8,5,2005-14165_gpt3.pdf,32,16.625
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,9,9,2106-09685_lora.pdf,26,16.625
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,10,5,2005-14165_gpt3.pdf,16,16.375
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,11,11,2203-02155_instructgpt.pdf,51,15.4375
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,12,11,2203-02155_instructgpt.pdf,44,15.375
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,13,2,1810-04805_bert.pdf,5,15.375
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,14,4,2005-11401_rag.pdf,5,15.375
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,15,11,2203-02155_instructgpt.pdf,3,15.3125
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,16,5,2005-14165_gpt3.pdf,67,15.125
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,17,5,2005-14165_gpt3.pdf,72,15.0625
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,18,9,2106-09685_lora.pdf,21,15.0
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,19,2,1810-04805_bert.pdf,2,14.9375
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,20,11,2203-02155_instructgpt.pdf,52,14.9375
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,21,4,2005-11401_rag.pdf,8,14.9375
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,22,2,1810-04805_bert.pdf,15,14.75
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,23,9,2106-09685_lora.pdf,22,14.6875
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,24,2,1810-04805_bert.pdf,1,14.6875
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,25,9,2106-09685_lora.pdf,7,14.5625
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,26,8,2103-00020_clip.pdf,3,14.5
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,27,13,2210-11416_flan.pdf,32,14.375
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,28,13,2210-11416_flan.pdf,46,14.3125
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,29,2,1810-04805_bert.pdf,8,14.25
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,30,2,1810-04805_bert.pdf,14,14.25
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,31,13,2210-11416_flan.pdf,33,14.1875
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,32,6,2009-03300_mmlu.pdf,1,13.9375
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,33,5,2005-14165_gpt3.pdf,31,13.9375
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,34,18,2307-03172_lost-in-the-middle.pdf,14,13.9375
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,35,4,2005-11401_rag.pdf,6,13.875
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,36,5,2005-14165_gpt3.pdf,69,13.8125
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,37,15,2302-13971_llama.pdf,2,13.8125
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,38,2,1810-04805_bert.pdf,3,13.625
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,39,20,2401-04088_mixtral.pdf,6,13.625
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,40,5,2005-14165_gpt3.pdf,8,13.5625
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,41,13,2210-11416_flan.pdf,44,13.5
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,42,2,1810-04805_bert.pdf,12,13.5
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,43,5,2005-14165_gpt3.pdf,14,13.5
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,44,4,2005-11401_rag.pdf,9,13.4375
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,45,9,2106-09685_lora.pdf,8,13.4375
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,46,5,2005-14165_gpt3.pdf,7,13.375
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,47,2,1810-04805_bert.pdf,6,13.375
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,48,2,1810-04805_bert.pdf,13,13.3125
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,49,2,1810-04805_bert.pdf,9,13.3125
+Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,50,20,2401-04088_mixtral.pdf,5,13.3125
+Q2,How many parameters does GPT-3 have?,1,5,2005-14165_gpt3.pdf,31,16.0
+Q2,How many parameters does GPT-3 have?,2,5,2005-14165_gpt3.pdf,14,15.75
+Q2,How many parameters does GPT-3 have?,3,5,2005-14165_gpt3.pdf,33,15.75
+Q2,How many parameters does GPT-3 have?,4,9,2106-09685_lora.pdf,8,15.5625
+Q2,How many parameters does GPT-3 have?,5,5,2005-14165_gpt3.pdf,5,15.5
+Q2,How many parameters does GPT-3 have?,6,6,2009-03300_mmlu.pdf,12,15.4375
+Q2,How many parameters does GPT-3 have?,7,5,2005-14165_gpt3.pdf,17,15.3125
+Q2,How many parameters does GPT-3 have?,8,5,2005-14165_gpt3.pdf,48,15.25
+Q2,How many parameters does GPT-3 have?,9,5,2005-14165_gpt3.pdf,1,15.25
+Q2,How many parameters does GPT-3 have?,10,6,2009-03300_mmlu.pdf,2,15.25
+Q2,How many parameters does GPT-3 have?,11,5,2005-14165_gpt3.pdf,9,15.25
+Q2,How many parameters does GPT-3 have?,12,5,2005-14165_gpt3.pdf,12,15.125
+Q2,How many parameters does GPT-3 have?,13,6,2009-03300_mmlu.pdf,7,15.0625
+Q2,How many parameters does GPT-3 have?,14,5,2005-14165_gpt3.pdf,29,15.0625
+Q2,How many parameters does GPT-3 have?,15,5,2005-14165_gpt3.pdf,23,15.0
+Q2,How many parameters does GPT-3 have?,16,5,2005-14165_gpt3.pdf,21,14.9375
+Q2,How many parameters does GPT-3 have?,17,5,2005-14165_gpt3.pdf,25,14.9375
+Q2,How many parameters does GPT-3 have?,18,5,2005-14165_gpt3.pdf,19,14.875
+Q2,How many parameters does GPT-3 have?,19,5,2005-14165_gpt3.pdf,22,14.8125
+Q2,How many parameters does GPT-3 have?,20,5,2005-14165_gpt3.pdf,30,14.8125
+Q2,How many parameters does GPT-3 have?,21,15,2302-13971_llama.pdf,9,14.8125
+Q2,How many parameters does GPT-3 have?,22,5,2005-14165_gpt3.pdf,13,14.75
+Q2,How many parameters does GPT-3 have?,23,5,2005-14165_gpt3.pdf,8,14.75
+Q2,How many parameters does GPT-3 have?,24,9,2106-09685_lora.pdf,9,14.6875
+Q2,How many parameters does GPT-3 have?,25,15,2302-13971_llama.pdf,4,14.6875
+Q2,How many parameters does GPT-3 have?,26,11,2203-02155_instructgpt.pdf,12,14.6875
+Q2,How many parameters does GPT-3 have?,27,5,2005-14165_gpt3.pdf,35,14.6875
+Q2,How many parameters does GPT-3 have?,28,11,2203-02155_instructgpt.pdf,15,14.6875
+Q2,How many parameters does GPT-3 have?,29,11,2203-02155_instructgpt.pdf,16,14.625
+Q2,How many parameters does GPT-3 have?,30,9,2106-09685_lora.pdf,26,14.625
+Q2,How many parameters does GPT-3 have?,31,5,2005-14165_gpt3.pdf,28,14.5625
+Q2,How many parameters does GPT-3 have?,32,5,2005-14165_gpt3.pdf,15,14.5625
+Q2,How many parameters does GPT-3 have?,33,9,2106-09685_lora.pdf,1,14.5625
+Q2,How many parameters does GPT-3 have?,34,6,2009-03300_mmlu.pdf,5,14.5
+Q2,How many parameters does GPT-3 have?,35,11,2203-02155_instructgpt.pdf,8,14.5
+Q2,How many parameters does GPT-3 have?,36,11,2203-02155_instructgpt.pdf,3,14.5
+Q2,How many parameters does GPT-3 have?,37,11,2203-02155_instructgpt.pdf,14,14.4375
+Q2,How many parameters does GPT-3 have?,38,5,2005-14165_gpt3.pdf,24,14.4375
+Q2,How many parameters does GPT-3 have?,39,5,2005-14165_gpt3.pdf,34,14.375
+Q2,How many parameters does GPT-3 have?,40,11,2203-02155_instructgpt.pdf,62,14.375
+Q2,How many parameters does GPT-3 have?,41,9,2106-09685_lora.pdf,23,14.25
+Q2,How many parameters does GPT-3 have?,42,11,2203-02155_instructgpt.pdf,30,14.25
+Q2,How many parameters does GPT-3 have?,43,6,2009-03300_mmlu.pdf,6,14.25
+Q2,How many parameters does GPT-3 have?,44,12,2210-03629_react.pdf,14,14.25
+Q2,How many parameters does GPT-3 have?,45,5,2005-14165_gpt3.pdf,11,14.25
+Q2,How many parameters does GPT-3 have?,46,15,2302-13971_llama.pdf,7,14.1875
+Q2,How many parameters does GPT-3 have?,47,11,2203-02155_instructgpt.pdf,63,14.1875
+Q2,How many parameters does GPT-3 have?,48,11,2203-02155_instructgpt.pdf,11,14.1875
+Q2,How many parameters does GPT-3 have?,49,5,2005-14165_gpt3.pdf,20,14.1875
+Q2,How many parameters does GPT-3 have?,50,5,2005-14165_gpt3.pdf,46,14.1875
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",1,15,2302-13971_llama.pdf,1,22.25
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",2,15,2302-13971_llama.pdf,8,22.25
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",3,15,2302-13971_llama.pdf,4,22.0
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",4,15,2302-13971_llama.pdf,6,22.0
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",5,15,2302-13971_llama.pdf,3,21.875
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",6,16,2305-14314_qlora.pdf,26,21.75
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",7,15,2302-13971_llama.pdf,7,21.5
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",8,18,2307-03172_lost-in-the-middle.pdf,16,21.0
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",9,15,2302-13971_llama.pdf,10,20.875
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",10,20,2401-04088_mixtral.pdf,5,20.375
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",11,16,2305-14314_qlora.pdf,15,20.375
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",12,15,2302-13971_llama.pdf,11,20.375
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",13,16,2305-14314_qlora.pdf,22,20.125
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",14,15,2302-13971_llama.pdf,17,20.125
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",15,15,2302-13971_llama.pdf,5,20.0
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",16,16,2305-14314_qlora.pdf,6,20.0
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",17,20,2401-04088_mixtral.pdf,4,19.75
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",18,16,2305-14314_qlora.pdf,8,19.375
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",19,20,2401-04088_mixtral.pdf,3,19.25
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",20,15,2302-13971_llama.pdf,9,19.125
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",21,18,2307-03172_lost-in-the-middle.pdf,15,18.875
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",22,16,2305-14314_qlora.pdf,25,18.75
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",23,19,2310-11511_self-rag.pdf,7,18.75
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",24,16,2305-14314_qlora.pdf,1,18.625
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",25,19,2310-11511_self-rag.pdf,18,18.375
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",26,19,2310-11511_self-rag.pdf,8,18.25
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",27,18,2307-03172_lost-in-the-middle.pdf,9,18.125
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",28,20,2401-04088_mixtral.pdf,6,18.0
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",29,18,2307-03172_lost-in-the-middle.pdf,4,17.75
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",30,16,2305-14314_qlora.pdf,7,17.75
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",31,16,2305-14314_qlora.pdf,4,17.625
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",32,5,2005-14165_gpt3.pdf,11,17.625
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",33,16,2305-14314_qlora.pdf,10,17.625
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",34,20,2401-04088_mixtral.pdf,1,17.625
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",35,15,2302-13971_llama.pdf,22,17.625
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",36,19,2310-11511_self-rag.pdf,9,17.5
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",37,20,2401-04088_mixtral.pdf,2,17.25
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",38,13,2210-11416_flan.pdf,17,16.875
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",39,16,2305-14314_qlora.pdf,14,16.75
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",40,5,2005-14165_gpt3.pdf,12,16.75
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",41,16,2305-14314_qlora.pdf,16,16.75
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",42,13,2210-11416_flan.pdf,11,16.5
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",43,19,2310-11511_self-rag.pdf,20,16.5
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",44,15,2302-13971_llama.pdf,19,16.375
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",45,20,2401-04088_mixtral.pdf,8,16.375
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",46,10,2201-11903_chain-of-thought.pdf,4,16.25
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",47,19,2310-11511_self-rag.pdf,10,16.125
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",48,19,2310-11511_self-rag.pdf,1,16.125
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",49,13,2210-11416_flan.pdf,51,16.125
+Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",50,18,2307-03172_lost-in-the-middle.pdf,14,16.125
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",1,9,2106-09685_lora.pdf,26,18.875
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",2,9,2106-09685_lora.pdf,10,18.875
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",3,16,2305-14314_qlora.pdf,22,18.375
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",4,9,2106-09685_lora.pdf,5,18.125
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",5,9,2106-09685_lora.pdf,24,18.125
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",6,16,2305-14314_qlora.pdf,6,18.125
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",7,9,2106-09685_lora.pdf,22,17.875
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",8,16,2305-14314_qlora.pdf,16,17.875
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",9,9,2106-09685_lora.pdf,23,17.625
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",10,16,2305-14314_qlora.pdf,7,17.625
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",11,16,2305-14314_qlora.pdf,3,17.625
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",12,9,2106-09685_lora.pdf,21,17.5
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",13,9,2106-09685_lora.pdf,1,17.5
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",14,9,2106-09685_lora.pdf,9,17.5
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",15,9,2106-09685_lora.pdf,6,17.5
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",16,9,2106-09685_lora.pdf,8,17.5
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",17,9,2106-09685_lora.pdf,12,17.375
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",18,16,2305-14314_qlora.pdf,4,17.0
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",19,21,2407-01449_colpali.pdf,18,17.0
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",20,9,2106-09685_lora.pdf,2,17.0
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",21,9,2106-09685_lora.pdf,20,16.625
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",22,16,2305-14314_qlora.pdf,1,16.625
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",23,16,2305-14314_qlora.pdf,14,16.625
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",24,9,2106-09685_lora.pdf,18,16.5
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",25,9,2106-09685_lora.pdf,7,16.375
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",26,16,2305-14314_qlora.pdf,2,15.9375
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",27,16,2305-14314_qlora.pdf,8,15.8125
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",28,9,2106-09685_lora.pdf,4,15.75
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",29,16,2305-14314_qlora.pdf,15,15.75
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",30,16,2305-14314_qlora.pdf,5,15.625
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",31,9,2106-09685_lora.pdf,19,15.375
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",32,16,2305-14314_qlora.pdf,23,15.3125
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",33,9,2106-09685_lora.pdf,17,15.3125
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",34,21,2407-01449_colpali.pdf,13,15.0625
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",35,9,2106-09685_lora.pdf,13,14.9375
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",36,21,2407-01449_colpali.pdf,6,14.875
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",37,16,2305-14314_qlora.pdf,10,14.625
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",38,16,2305-14314_qlora.pdf,26,14.5625
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",39,14,2212-08073_constitutional-ai.pdf,11,13.6875
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",40,11,2203-02155_instructgpt.pdf,39,13.5625
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",41,2,1810-04805_bert.pdf,6,13.5
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",42,14,2212-08073_constitutional-ai.pdf,12,13.5
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",43,15,2302-13971_llama.pdf,5,13.4375
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",44,15,2302-13971_llama.pdf,1,13.4375
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",45,15,2302-13971_llama.pdf,4,13.375
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",46,16,2305-14314_qlora.pdf,9,13.375
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",47,5,2005-14165_gpt3.pdf,11,13.3125
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",48,5,2005-14165_gpt3.pdf,5,13.25
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",49,15,2302-13971_llama.pdf,10,13.1875
+Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",50,15,2302-13971_llama.pdf,11,13.125
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",1,20,2401-04088_mixtral.pdf,1,24.25
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",2,20,2401-04088_mixtral.pdf,4,22.75
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",3,20,2401-04088_mixtral.pdf,8,22.5
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",4,20,2401-04088_mixtral.pdf,2,22.25
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",5,20,2401-04088_mixtral.pdf,3,21.5
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",6,15,2302-13971_llama.pdf,3,19.75
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",7,5,2005-14165_gpt3.pdf,46,19.25
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",8,20,2401-04088_mixtral.pdf,12,19.0
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",9,20,2401-04088_mixtral.pdf,7,18.875
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",10,5,2005-14165_gpt3.pdf,8,18.75
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",11,5,2005-14165_gpt3.pdf,9,18.375
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",12,13,2210-11416_flan.pdf,6,18.25
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",13,9,2106-09685_lora.pdf,6,18.125
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",14,20,2401-04088_mixtral.pdf,6,18.0
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",15,20,2401-04088_mixtral.pdf,5,17.75
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",16,9,2106-09685_lora.pdf,5,17.625
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",17,18,2307-03172_lost-in-the-middle.pdf,7,17.625
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",18,7,2010-11929_vit.pdf,20,17.25
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",19,2,1810-04805_bert.pdf,3,16.875
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",20,21,2407-01449_colpali.pdf,9,16.875
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",21,15,2302-13971_llama.pdf,4,16.75
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",22,2,1810-04805_bert.pdf,9,16.75
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",23,21,2407-01449_colpali.pdf,6,16.625
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",24,1,1706-03762_attention-is-all-you-need.pdf,5,16.625
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",25,2,1810-04805_bert.pdf,13,16.625
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",26,5,2005-14165_gpt3.pdf,22,16.5
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",27,15,2302-13971_llama.pdf,11,16.5
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",28,19,2310-11511_self-rag.pdf,20,16.5
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",29,16,2305-14314_qlora.pdf,25,16.5
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",30,12,2210-03629_react.pdf,7,16.5
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",31,13,2210-11416_flan.pdf,11,16.375
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",32,8,2103-00020_clip.pdf,5,16.375
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",33,0,1512-03385_resnet.pdf,7,16.375
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",34,21,2407-01449_colpali.pdf,8,16.375
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",35,1,1706-03762_attention-is-all-you-need.pdf,6,16.375
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",36,2,1810-04805_bert.pdf,7,16.375
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",37,16,2305-14314_qlora.pdf,22,16.375
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",38,16,2305-14314_qlora.pdf,16,16.375
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",39,15,2302-13971_llama.pdf,10,16.375
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",40,18,2307-03172_lost-in-the-middle.pdf,17,16.375
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",41,9,2106-09685_lora.pdf,9,16.375
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",42,9,2106-09685_lora.pdf,3,16.25
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",43,13,2210-11416_flan.pdf,46,16.25
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",44,13,2210-11416_flan.pdf,5,16.25
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",45,9,2106-09685_lora.pdf,25,16.25
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",46,18,2307-03172_lost-in-the-middle.pdf,8,16.25
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",47,18,2307-03172_lost-in-the-middle.pdf,16,16.125
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",48,7,2010-11929_vit.pdf,17,16.125
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",49,15,2302-13971_llama.pdf,8,16.125
+Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",50,7,2010-11929_vit.pdf,5,16.125
+Q13,How many image-text pairs was CLIP trained on?,1,8,2103-00020_clip.pdf,20,15.1875
+Q13,How many image-text pairs was CLIP trained on?,2,8,2103-00020_clip.pdf,45,14.3125
+Q13,How many image-text pairs was CLIP trained on?,3,8,2103-00020_clip.pdf,26,14.125
+Q13,How many image-text pairs was CLIP trained on?,4,8,2103-00020_clip.pdf,7,13.9375
+Q13,How many image-text pairs was CLIP trained on?,5,21,2407-01449_colpali.pdf,22,13.8125
+Q13,How many image-text pairs was CLIP trained on?,6,8,2103-00020_clip.pdf,4,13.625
+Q13,How many image-text pairs was CLIP trained on?,7,8,2103-00020_clip.pdf,2,13.4375
+Q13,How many image-text pairs was CLIP trained on?,8,8,2103-00020_clip.pdf,42,13.375
+Q13,How many image-text pairs was CLIP trained on?,9,8,2103-00020_clip.pdf,6,13.3125
+Q13,How many image-text pairs was CLIP trained on?,10,8,2103-00020_clip.pdf,1,13.1875
+Q13,How many image-text pairs was CLIP trained on?,11,8,2103-00020_clip.pdf,27,13.0625
+Q13,How many image-text pairs was CLIP trained on?,12,8,2103-00020_clip.pdf,3,13.0
+Q13,How many image-text pairs was CLIP trained on?,13,8,2103-00020_clip.pdf,24,12.8125
+Q13,How many image-text pairs was CLIP trained on?,14,8,2103-00020_clip.pdf,38,12.8125
+Q13,How many image-text pairs was CLIP trained on?,15,8,2103-00020_clip.pdf,8,12.6875
+Q13,How many image-text pairs was CLIP trained on?,16,8,2103-00020_clip.pdf,5,12.625
+Q13,How many image-text pairs was CLIP trained on?,17,8,2103-00020_clip.pdf,14,12.5625
+Q13,How many image-text pairs was CLIP trained on?,18,8,2103-00020_clip.pdf,19,12.4375
+Q13,How many image-text pairs was CLIP trained on?,19,8,2103-00020_clip.pdf,18,12.3125
+Q13,How many image-text pairs was CLIP trained on?,20,8,2103-00020_clip.pdf,16,12.3125
+Q13,How many image-text pairs was CLIP trained on?,21,8,2103-00020_clip.pdf,12,12.1875
+Q13,How many image-text pairs was CLIP trained on?,22,8,2103-00020_clip.pdf,44,12.125
+Q13,How many image-text pairs was CLIP trained on?,23,8,2103-00020_clip.pdf,23,12.0625
+Q13,How many image-text pairs was CLIP trained on?,24,8,2103-00020_clip.pdf,46,12.0
+Q13,How many image-text pairs was CLIP trained on?,25,21,2407-01449_colpali.pdf,7,11.9375
+Q13,How many image-text pairs was CLIP trained on?,26,8,2103-00020_clip.pdf,47,11.875
+Q13,How many image-text pairs was CLIP trained on?,27,8,2103-00020_clip.pdf,37,11.8125
+Q13,How many image-text pairs was CLIP trained on?,28,8,2103-00020_clip.pdf,48,11.8125
+Q13,How many image-text pairs was CLIP trained on?,29,8,2103-00020_clip.pdf,9,11.6875
+Q13,How many image-text pairs was CLIP trained on?,30,8,2103-00020_clip.pdf,13,11.6875
+Q13,How many image-text pairs was CLIP trained on?,31,8,2103-00020_clip.pdf,11,11.6875
+Q13,How many image-text pairs was CLIP trained on?,32,8,2103-00020_clip.pdf,25,11.625
+Q13,How many image-text pairs was CLIP trained on?,33,8,2103-00020_clip.pdf,15,11.4375
+Q13,How many image-text pairs was CLIP trained on?,34,8,2103-00020_clip.pdf,17,11.125
+Q13,How many image-text pairs was CLIP trained on?,35,8,2103-00020_clip.pdf,10,11.125
+Q13,How many image-text pairs was CLIP trained on?,36,8,2103-00020_clip.pdf,43,11.0625
+Q13,How many image-text pairs was CLIP trained on?,37,21,2407-01449_colpali.pdf,8,10.75
+Q13,How many image-text pairs was CLIP trained on?,38,8,2103-00020_clip.pdf,41,10.25
+Q13,How many image-text pairs was CLIP trained on?,39,21,2407-01449_colpali.pdf,5,10.25
+Q13,How many image-text pairs was CLIP trained on?,40,2,1810-04805_bert.pdf,5,10.125
+Q13,How many image-text pairs was CLIP trained on?,41,21,2407-01449_colpali.pdf,15,9.9375
+Q13,How many image-text pairs was CLIP trained on?,42,7,2010-11929_vit.pdf,17,9.8125
+Q13,How many image-text pairs was CLIP trained on?,43,21,2407-01449_colpali.pdf,13,9.75
+Q13,How many image-text pairs was CLIP trained on?,44,2,1810-04805_bert.pdf,4,9.6875
+Q13,How many image-text pairs was CLIP trained on?,45,2,1810-04805_bert.pdf,14,9.625
+Q13,How many image-text pairs was CLIP trained on?,46,8,2103-00020_clip.pdf,21,9.625
+Q13,How many image-text pairs was CLIP trained on?,47,7,2010-11929_vit.pdf,1,9.625
+Q13,How many image-text pairs was CLIP trained on?,48,2,1810-04805_bert.pdf,15,9.5
+Q13,How many image-text pairs was CLIP trained on?,49,5,2005-14165_gpt3.pdf,29,9.4375
+Q13,How many image-text pairs was CLIP trained on?,50,2,1810-04805_bert.pdf,3,9.4375
+Q14,How many subjects does the MMLU benchmark cover?,1,20,2401-04088_mixtral.pdf,5,13.5
+Q14,How many subjects does the MMLU benchmark cover?,2,16,2305-14314_qlora.pdf,8,13.4375
+Q14,How many subjects does the MMLU benchmark cover?,3,15,2302-13971_llama.pdf,7,13.1875
+Q14,How many subjects does the MMLU benchmark cover?,4,15,2302-13971_llama.pdf,18,12.9375
+Q14,How many subjects does the MMLU benchmark cover?,5,13,2210-11416_flan.pdf,7,12.9375
+Q14,How many subjects does the MMLU benchmark cover?,6,13,2210-11416_flan.pdf,36,12.875
+Q14,How many subjects does the MMLU benchmark cover?,7,13,2210-11416_flan.pdf,11,12.8125
+Q14,How many subjects does the MMLU benchmark cover?,8,13,2210-11416_flan.pdf,5,12.8125
+Q14,How many subjects does the MMLU benchmark cover?,9,13,2210-11416_flan.pdf,8,12.75
+Q14,How many subjects does the MMLU benchmark cover?,10,20,2401-04088_mixtral.pdf,4,12.625
+Q14,How many subjects does the MMLU benchmark cover?,11,13,2210-11416_flan.pdf,24,12.625
+Q14,How many subjects does the MMLU benchmark cover?,12,13,2210-11416_flan.pdf,3,12.5625
+Q14,How many subjects does the MMLU benchmark cover?,13,13,2210-11416_flan.pdf,47,12.5
+Q14,How many subjects does the MMLU benchmark cover?,14,16,2305-14314_qlora.pdf,24,12.4375
+Q14,How many subjects does the MMLU benchmark cover?,15,20,2401-04088_mixtral.pdf,3,12.4375
+Q14,How many subjects does the MMLU benchmark cover?,16,13,2210-11416_flan.pdf,40,12.3125
+Q14,How many subjects does the MMLU benchmark cover?,17,13,2210-11416_flan.pdf,38,12.125
+Q14,How many subjects does the MMLU benchmark cover?,18,16,2305-14314_qlora.pdf,15,12.125
+Q14,How many subjects does the MMLU benchmark cover?,19,13,2210-11416_flan.pdf,35,12.0625
+Q14,How many subjects does the MMLU benchmark cover?,20,16,2305-14314_qlora.pdf,2,12.0
+Q14,How many subjects does the MMLU benchmark cover?,21,13,2210-11416_flan.pdf,39,11.875
+Q14,How many subjects does the MMLU benchmark cover?,22,13,2210-11416_flan.pdf,37,11.75
+Q14,How many subjects does the MMLU benchmark cover?,23,15,2302-13971_llama.pdf,6,11.75
+Q14,How many subjects does the MMLU benchmark cover?,24,13,2210-11416_flan.pdf,6,11.6875
+Q14,How many subjects does the MMLU benchmark cover?,25,13,2210-11416_flan.pdf,23,11.625
+Q14,How many subjects does the MMLU benchmark cover?,26,16,2305-14314_qlora.pdf,7,11.625
+Q14,How many subjects does the MMLU benchmark cover?,27,13,2210-11416_flan.pdf,2,11.5625
+Q14,How many subjects does the MMLU benchmark cover?,28,13,2210-11416_flan.pdf,1,11.5625
+Q14,How many subjects does the MMLU benchmark cover?,29,13,2210-11416_flan.pdf,10,11.5
+Q14,How many subjects does the MMLU benchmark cover?,30,16,2305-14314_qlora.pdf,6,11.0625
+Q14,How many subjects does the MMLU benchmark cover?,31,16,2305-14314_qlora.pdf,10,10.9375
+Q14,How many subjects does the MMLU benchmark cover?,32,6,2009-03300_mmlu.pdf,1,10.875
+Q14,How many subjects does the MMLU benchmark cover?,33,10,2201-11903_chain-of-thought.pdf,21,10.875
+Q14,How many subjects does the MMLU benchmark cover?,34,13,2210-11416_flan.pdf,54,10.5625
+Q14,How many subjects does the MMLU benchmark cover?,35,16,2305-14314_qlora.pdf,23,10.3125
+Q14,How many subjects does the MMLU benchmark cover?,36,19,2310-11511_self-rag.pdf,7,10.25
+Q14,How many subjects does the MMLU benchmark cover?,37,9,2106-09685_lora.pdf,17,10.25
+Q14,How many subjects does the MMLU benchmark cover?,38,15,2302-13971_llama.pdf,1,10.1875
+Q14,How many subjects does the MMLU benchmark cover?,39,2,1810-04805_bert.pdf,16,10.125
+Q14,How many subjects does the MMLU benchmark cover?,40,20,2401-04088_mixtral.pdf,6,10.0625
+Q14,How many subjects does the MMLU benchmark cover?,41,2,1810-04805_bert.pdf,14,10.0625
+Q14,How many subjects does the MMLU benchmark cover?,42,5,2005-14165_gpt3.pdf,18,9.875
+Q14,How many subjects does the MMLU benchmark cover?,43,9,2106-09685_lora.pdf,18,9.875
+Q14,How many subjects does the MMLU benchmark cover?,44,21,2407-01449_colpali.pdf,7,9.875
+Q14,How many subjects does the MMLU benchmark cover?,45,2,1810-04805_bert.pdf,2,9.8125
+Q14,How many subjects does the MMLU benchmark cover?,46,6,2009-03300_mmlu.pdf,2,9.75
+Q14,How many subjects does the MMLU benchmark cover?,47,9,2106-09685_lora.pdf,7,9.75
+Q14,How many subjects does the MMLU benchmark cover?,48,5,2005-14165_gpt3.pdf,67,9.75
+Q14,How many subjects does the MMLU benchmark cover?,49,10,2201-11903_chain-of-thought.pdf,22,9.6875
+Q14,How many subjects does the MMLU benchmark cover?,50,17,2305-18290_dpo.pdf,14,9.6875
+Q15,"What does DPR stand for, and what are its two encoders?",1,3,2004-04906_dpr.pdf,3,18.875
+Q15,"What does DPR stand for, and what are its two encoders?",2,4,2005-11401_rag.pdf,3,18.125
+Q15,"What does DPR stand for, and what are its two encoders?",3,3,2004-04906_dpr.pdf,2,17.875
+Q15,"What does DPR stand for, and what are its two encoders?",4,3,2004-04906_dpr.pdf,5,16.25
+Q15,"What does DPR stand for, and what are its two encoders?",5,3,2004-04906_dpr.pdf,13,16.125
+Q15,"What does DPR stand for, and what are its two encoders?",6,3,2004-04906_dpr.pdf,7,16.125
+Q15,"What does DPR stand for, and what are its two encoders?",7,3,2004-04906_dpr.pdf,12,16.125
+Q15,"What does DPR stand for, and what are its two encoders?",8,3,2004-04906_dpr.pdf,8,16.0
+Q15,"What does DPR stand for, and what are its two encoders?",9,3,2004-04906_dpr.pdf,9,15.75
+Q15,"What does DPR stand for, and what are its two encoders?",10,4,2005-11401_rag.pdf,4,15.6875
+Q15,"What does DPR stand for, and what are its two encoders?",11,4,2005-11401_rag.pdf,2,15.4375
+Q15,"What does DPR stand for, and what are its two encoders?",12,3,2004-04906_dpr.pdf,6,15.3125
+Q15,"What does DPR stand for, and what are its two encoders?",13,4,2005-11401_rag.pdf,18,15.1875
+Q15,"What does DPR stand for, and what are its two encoders?",14,3,2004-04906_dpr.pdf,4,14.9375
+Q15,"What does DPR stand for, and what are its two encoders?",15,4,2005-11401_rag.pdf,5,13.1875
+Q15,"What does DPR stand for, and what are its two encoders?",16,17,2305-18290_dpo.pdf,23,12.25
+Q15,"What does DPR stand for, and what are its two encoders?",17,5,2005-14165_gpt3.pdf,40,12.1875
+Q15,"What does DPR stand for, and what are its two encoders?",18,21,2407-01449_colpali.pdf,5,12.125
+Q15,"What does DPR stand for, and what are its two encoders?",19,3,2004-04906_dpr.pdf,1,12.0625
+Q15,"What does DPR stand for, and what are its two encoders?",20,17,2305-18290_dpo.pdf,19,12.0625
+Q15,"What does DPR stand for, and what are its two encoders?",21,17,2305-18290_dpo.pdf,10,11.9375
+Q15,"What does DPR stand for, and what are its two encoders?",22,17,2305-18290_dpo.pdf,2,11.9375
+Q15,"What does DPR stand for, and what are its two encoders?",23,1,1706-03762_attention-is-all-you-need.pdf,6,11.875
+Q15,"What does DPR stand for, and what are its two encoders?",24,17,2305-18290_dpo.pdf,8,11.875
+Q15,"What does DPR stand for, and what are its two encoders?",25,17,2305-18290_dpo.pdf,24,11.8125
+Q15,"What does DPR stand for, and what are its two encoders?",26,17,2305-18290_dpo.pdf,1,11.75
+Q15,"What does DPR stand for, and what are its two encoders?",27,17,2305-18290_dpo.pdf,5,11.75
+Q15,"What does DPR stand for, and what are its two encoders?",28,9,2106-09685_lora.pdf,18,11.6875
+Q15,"What does DPR stand for, and what are its two encoders?",29,17,2305-18290_dpo.pdf,6,11.5
+Q15,"What does DPR stand for, and what are its two encoders?",30,21,2407-01449_colpali.pdf,24,11.4375
+Q15,"What does DPR stand for, and what are its two encoders?",31,5,2005-14165_gpt3.pdf,32,11.3125
+Q15,"What does DPR stand for, and what are its two encoders?",32,17,2305-18290_dpo.pdf,7,11.3125
+Q15,"What does DPR stand for, and what are its two encoders?",33,17,2305-18290_dpo.pdf,26,11.25
+Q15,"What does DPR stand for, and what are its two encoders?",34,17,2305-18290_dpo.pdf,15,11.1875
+Q15,"What does DPR stand for, and what are its two encoders?",35,18,2307-03172_lost-in-the-middle.pdf,3,11.1875
+Q15,"What does DPR stand for, and what are its two encoders?",36,11,2203-02155_instructgpt.pdf,9,11.125
+Q15,"What does DPR stand for, and what are its two encoders?",37,4,2005-11401_rag.pdf,6,11.125
+Q15,"What does DPR stand for, and what are its two encoders?",38,4,2005-11401_rag.pdf,7,11.125
+Q15,"What does DPR stand for, and what are its two encoders?",39,3,2004-04906_dpr.pdf,10,11.125
+Q15,"What does DPR stand for, and what are its two encoders?",40,5,2005-14165_gpt3.pdf,62,11.125
+Q15,"What does DPR stand for, and what are its two encoders?",41,2,1810-04805_bert.pdf,2,11.125
+Q15,"What does DPR stand for, and what are its two encoders?",42,19,2310-11511_self-rag.pdf,22,11.125
+Q15,"What does DPR stand for, and what are its two encoders?",43,13,2210-11416_flan.pdf,5,11.125
+Q15,"What does DPR stand for, and what are its two encoders?",44,18,2307-03172_lost-in-the-middle.pdf,2,11.0625
+Q15,"What does DPR stand for, and what are its two encoders?",45,18,2307-03172_lost-in-the-middle.pdf,8,11.0625
+Q15,"What does DPR stand for, and what are its two encoders?",46,21,2407-01449_colpali.pdf,1,11.0
+Q15,"What does DPR stand for, and what are its two encoders?",47,17,2305-18290_dpo.pdf,17,11.0
+Q15,"What does DPR stand for, and what are its two encoders?",48,17,2305-18290_dpo.pdf,9,10.9375
+Q15,"What does DPR stand for, and what are its two encoders?",49,20,2401-04088_mixtral.pdf,6,10.9375
+Q15,"What does DPR stand for, and what are its two encoders?",50,19,2310-11511_self-rag.pdf,13,10.9375
+Q17,What are BERT's two pretraining tasks?,1,2,1810-04805_bert.pdf,3,15.5625
+Q17,What are BERT's two pretraining tasks?,2,2,1810-04805_bert.pdf,12,15.5625
+Q17,What are BERT's two pretraining tasks?,3,2,1810-04805_bert.pdf,1,15.4375
+Q17,What are BERT's two pretraining tasks?,4,2,1810-04805_bert.pdf,5,14.75
+Q17,What are BERT's two pretraining tasks?,5,2,1810-04805_bert.pdf,13,14.75
+Q17,What are BERT's two pretraining tasks?,6,2,1810-04805_bert.pdf,2,14.5
+Q17,What are BERT's two pretraining tasks?,7,2,1810-04805_bert.pdf,4,14.4375
+Q17,What are BERT's two pretraining tasks?,8,2,1810-04805_bert.pdf,14,14.375
+Q17,What are BERT's two pretraining tasks?,9,21,2407-01449_colpali.pdf,23,13.9375
+Q17,What are BERT's two pretraining tasks?,10,2,1810-04805_bert.pdf,16,13.625
+Q17,What are BERT's two pretraining tasks?,11,2,1810-04805_bert.pdf,8,13.625
+Q17,What are BERT's two pretraining tasks?,12,2,1810-04805_bert.pdf,15,13.3125
+Q17,What are BERT's two pretraining tasks?,13,2,1810-04805_bert.pdf,9,13.125
+Q17,What are BERT's two pretraining tasks?,14,7,2010-11929_vit.pdf,10,12.875
+Q17,What are BERT's two pretraining tasks?,15,7,2010-11929_vit.pdf,2,12.8125
+Q17,What are BERT's two pretraining tasks?,16,21,2407-01449_colpali.pdf,12,12.5625
+Q17,What are BERT's two pretraining tasks?,17,10,2201-11903_chain-of-thought.pdf,11,12.375
+Q17,What are BERT's two pretraining tasks?,18,7,2010-11929_vit.pdf,9,12.375
+Q17,What are BERT's two pretraining tasks?,19,3,2004-04906_dpr.pdf,9,12.3125
+Q17,What are BERT's two pretraining tasks?,20,9,2106-09685_lora.pdf,7,12.1875
+Q17,What are BERT's two pretraining tasks?,21,7,2010-11929_vit.pdf,3,12.1875
+Q17,What are BERT's two pretraining tasks?,22,7,2010-11929_vit.pdf,5,12.0
+Q17,What are BERT's two pretraining tasks?,23,9,2106-09685_lora.pdf,8,12.0
+Q17,What are BERT's two pretraining tasks?,24,9,2106-09685_lora.pdf,13,11.9375
+Q17,What are BERT's two pretraining tasks?,25,10,2201-11903_chain-of-thought.pdf,24,11.9375
+Q17,What are BERT's two pretraining tasks?,26,5,2005-14165_gpt3.pdf,71,11.8125
+Q17,What are BERT's two pretraining tasks?,27,9,2106-09685_lora.pdf,1,11.8125
+Q17,What are BERT's two pretraining tasks?,28,16,2305-14314_qlora.pdf,19,11.75
+Q17,What are BERT's two pretraining tasks?,29,2,1810-04805_bert.pdf,7,11.75
+Q17,What are BERT's two pretraining tasks?,30,4,2005-11401_rag.pdf,11,11.6875
+Q17,What are BERT's two pretraining tasks?,31,10,2201-11903_chain-of-thought.pdf,12,11.6875
+Q17,What are BERT's two pretraining tasks?,32,3,2004-04906_dpr.pdf,10,11.6875
+Q17,What are BERT's two pretraining tasks?,33,15,2302-13971_llama.pdf,11,11.625
+Q17,What are BERT's two pretraining tasks?,34,5,2005-14165_gpt3.pdf,68,11.5625
+Q17,What are BERT's two pretraining tasks?,35,6,2009-03300_mmlu.pdf,9,11.5625
+Q17,What are BERT's two pretraining tasks?,36,4,2005-11401_rag.pdf,9,11.5
+Q17,What are BERT's two pretraining tasks?,37,5,2005-14165_gpt3.pdf,9,11.4375
+Q17,What are BERT's two pretraining tasks?,38,3,2004-04906_dpr.pdf,2,11.4375
+Q17,What are BERT's two pretraining tasks?,39,5,2005-14165_gpt3.pdf,73,11.4375
+Q17,What are BERT's two pretraining tasks?,40,6,2009-03300_mmlu.pdf,2,11.375
+Q17,What are BERT's two pretraining tasks?,41,6,2009-03300_mmlu.pdf,8,11.375
+Q17,What are BERT's two pretraining tasks?,42,7,2010-11929_vit.pdf,11,11.3125
+Q17,What are BERT's two pretraining tasks?,43,2,1810-04805_bert.pdf,6,11.25
+Q17,What are BERT's two pretraining tasks?,44,5,2005-14165_gpt3.pdf,1,11.1875
+Q17,What are BERT's two pretraining tasks?,45,5,2005-14165_gpt3.pdf,13,11.1875
+Q17,What are BERT's two pretraining tasks?,46,15,2302-13971_llama.pdf,2,11.1875
+Q17,What are BERT's two pretraining tasks?,47,21,2407-01449_colpali.pdf,13,11.125
+Q17,What are BERT's two pretraining tasks?,48,3,2004-04906_dpr.pdf,8,11.0625
+Q17,What are BERT's two pretraining tasks?,49,5,2005-14165_gpt3.pdf,20,11.0
+Q17,What are BERT's two pretraining tasks?,50,3,2004-04906_dpr.pdf,3,11.0
+Q20,"What did ""Lost in the Middle"" find about document position?",1,18,2307-03172_lost-in-the-middle.pdf,1,15.125
+Q20,"What did ""Lost in the Middle"" find about document position?",2,18,2307-03172_lost-in-the-middle.pdf,3,12.5625
+Q20,"What did ""Lost in the Middle"" find about document position?",3,18,2307-03172_lost-in-the-middle.pdf,2,10.4375
+Q20,"What did ""Lost in the Middle"" find about document position?",4,18,2307-03172_lost-in-the-middle.pdf,9,10.125
+Q20,"What did ""Lost in the Middle"" find about document position?",5,4,2005-11401_rag.pdf,7,10.125
+Q20,"What did ""Lost in the Middle"" find about document position?",6,4,2005-11401_rag.pdf,2,9.875
+Q20,"What did ""Lost in the Middle"" find about document position?",7,18,2307-03172_lost-in-the-middle.pdf,5,9.6875
+Q20,"What did ""Lost in the Middle"" find about document position?",8,12,2210-03629_react.pdf,28,9.625
+Q20,"What did ""Lost in the Middle"" find about document position?",9,18,2307-03172_lost-in-the-middle.pdf,15,9.5625
+Q20,"What did ""Lost in the Middle"" find about document position?",10,12,2210-03629_react.pdf,32,9.5
+Q20,"What did ""Lost in the Middle"" find about document position?",11,12,2210-03629_react.pdf,29,9.4375
+Q20,"What did ""Lost in the Middle"" find about document position?",12,6,2009-03300_mmlu.pdf,21,9.375
+Q20,"What did ""Lost in the Middle"" find about document position?",13,5,2005-14165_gpt3.pdf,24,9.375
+Q20,"What did ""Lost in the Middle"" find about document position?",14,18,2307-03172_lost-in-the-middle.pdf,8,9.375
+Q20,"What did ""Lost in the Middle"" find about document position?",15,6,2009-03300_mmlu.pdf,10,9.3125
+Q20,"What did ""Lost in the Middle"" find about document position?",16,7,2010-11929_vit.pdf,9,9.3125
+Q20,"What did ""Lost in the Middle"" find about document position?",17,12,2210-03629_react.pdf,33,9.25
+Q20,"What did ""Lost in the Middle"" find about document position?",18,16,2305-14314_qlora.pdf,16,9.25
+Q20,"What did ""Lost in the Middle"" find about document position?",19,18,2307-03172_lost-in-the-middle.pdf,14,9.25
+Q20,"What did ""Lost in the Middle"" find about document position?",20,12,2210-03629_react.pdf,18,9.1875
+Q20,"What did ""Lost in the Middle"" find about document position?",21,12,2210-03629_react.pdf,2,9.1875
+Q20,"What did ""Lost in the Middle"" find about document position?",22,4,2005-11401_rag.pdf,18,9.1875
+Q20,"What did ""Lost in the Middle"" find about document position?",23,18,2307-03172_lost-in-the-middle.pdf,11,9.1875
+Q20,"What did ""Lost in the Middle"" find about document position?",24,12,2210-03629_react.pdf,24,9.125
+Q20,"What did ""Lost in the Middle"" find about document position?",25,17,2305-18290_dpo.pdf,27,9.125
+Q20,"What did ""Lost in the Middle"" find about document position?",26,5,2005-14165_gpt3.pdf,33,9.0625
+Q20,"What did ""Lost in the Middle"" find about document position?",27,12,2210-03629_react.pdf,30,9.0625
+Q20,"What did ""Lost in the Middle"" find about document position?",28,8,2103-00020_clip.pdf,18,9.0625
+Q20,"What did ""Lost in the Middle"" find about document position?",29,5,2005-14165_gpt3.pdf,43,9.0625
+Q20,"What did ""Lost in the Middle"" find about document position?",30,11,2203-02155_instructgpt.pdf,63,9.0
+Q20,"What did ""Lost in the Middle"" find about document position?",31,12,2210-03629_react.pdf,15,9.0
+Q20,"What did ""Lost in the Middle"" find about document position?",32,5,2005-14165_gpt3.pdf,35,9.0
+Q20,"What did ""Lost in the Middle"" find about document position?",33,4,2005-11401_rag.pdf,6,9.0
+Q20,"What did ""Lost in the Middle"" find about document position?",34,21,2407-01449_colpali.pdf,15,9.0
+Q20,"What did ""Lost in the Middle"" find about document position?",35,19,2310-11511_self-rag.pdf,22,8.875
+Q20,"What did ""Lost in the Middle"" find about document position?",36,12,2210-03629_react.pdf,26,8.875
+Q20,"What did ""Lost in the Middle"" find about document position?",37,5,2005-14165_gpt3.pdf,6,8.875
+Q20,"What did ""Lost in the Middle"" find about document position?",38,18,2307-03172_lost-in-the-middle.pdf,4,8.875
+Q20,"What did ""Lost in the Middle"" find about document position?",39,18,2307-03172_lost-in-the-middle.pdf,7,8.875
+Q20,"What did ""Lost in the Middle"" find about document position?",40,18,2307-03172_lost-in-the-middle.pdf,12,8.875
+Q20,"What did ""Lost in the Middle"" find about document position?",41,21,2407-01449_colpali.pdf,12,8.875
+Q20,"What did ""Lost in the Middle"" find about document position?",42,12,2210-03629_react.pdf,9,8.875
+Q20,"What did ""Lost in the Middle"" find about document position?",43,12,2210-03629_react.pdf,21,8.875
+Q20,"What did ""Lost in the Middle"" find about document position?",44,2,1810-04805_bert.pdf,4,8.875
+Q20,"What did ""Lost in the Middle"" find about document position?",45,6,2009-03300_mmlu.pdf,2,8.8125
+Q20,"What did ""Lost in the Middle"" find about document position?",46,19,2310-11511_self-rag.pdf,20,8.8125
+Q20,"What did ""Lost in the Middle"" find about document position?",47,10,2201-11903_chain-of-thought.pdf,27,8.8125
+Q20,"What did ""Lost in the Middle"" find about document position?",48,12,2210-03629_react.pdf,14,8.8125
+Q20,"What did ""Lost in the Middle"" find about document position?",49,8,2103-00020_clip.pdf,32,8.8125
+Q20,"What did ""Lost in the Middle"" find about document position?",50,11,2203-02155_instructgpt.pdf,20,8.8125
