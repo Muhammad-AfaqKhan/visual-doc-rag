@@ -1,0 +1,31 @@
+system,q_id,verdict,reason
+visual,Q1,false refusal,28.4 on given Attention pp.1 and 8
+visual,Q2,borderline,175B only as model name on given GPT-3 p31
+visual,Q6,correct,65B and 1.4T tokens
+visual,Q9,partial,finding right but range wrong (8 to 64 vs 1/2/4/8/64)
+visual,Q12,partial,8 experts and 47B/13B right; 2 active per token missed
+visual,Q13,correct refusal,400M on none of given CLIP pages
+visual,Q14,correct refusal,MMLU paper never retrieved
+visual,Q15,partial,expansion right; encoder roles swapped
+visual,Q17,correct,MLM and NSP
+visual,Q20,correct,middle positions degrade performance
+text,Q1,correct,28.4
+text,Q2,correct,175 billion stated on given LoRA p8
+text,Q6,false refusal,65B on given LLaMA p1; refused instead of partial answer
+text,Q9,wrong,range 8 to 256 unsupported by given pages
+text,Q12,partial,8 experts and 47B/13B right; 2 active per token missed
+text,Q13,correct refusal,400M on none of given CLIP pages
+text,Q14,false refusal,57 tasks on given MMLU pp.3 and 2
+text,Q15,correct,Dense Passage Retriever; question and passage encoders
+text,Q17,borderline,only figure labels Mask LM and NSP on given BERT p3; full names expanded from model knowledge
+text,Q20,correct,middle positions degrade performance
+hybrid,Q1,correct,28.4
+hybrid,Q2,false refusal,175 billion stated on given LoRA p8
+hybrid,Q6,correct,65.2B and 1.4T tokens
+hybrid,Q9,wrong,range 8 to 256 unsupported by given pages
+hybrid,Q12,partial,8 experts and 47B/13B right; 2 active per token missed
+hybrid,Q13,correct refusal,400M on none of given CLIP pages
+hybrid,Q14,false refusal,57 subjects in table on given Mixtral p5
+hybrid,Q15,correct,Dense Passage Retriever; E_Q question and E_P passage encoders
+hybrid,Q17,correct,MLM and NSP
+hybrid,Q20,correct,middle positions degrade performance
