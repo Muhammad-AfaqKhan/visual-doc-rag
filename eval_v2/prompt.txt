@@ -1,0 +1,3 @@
+Question: {question}
+
+Answer using ONLY the page images above. Keep it short and factual. If the answer is not in these pages, reply exactly: NOT IN THESE PAGES. On the last line write: Pages used: followed by the page labels you used.
