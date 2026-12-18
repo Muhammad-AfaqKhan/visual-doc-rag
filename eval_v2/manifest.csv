@@ -1,0 +1,61 @@
+system,q_id,question,rank,file,page,image_filename
+text,Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,1,1706-03762_attention-is-all-you-need.pdf,8,1706-03762_attention-is-all-you-need_p008.png
+text,Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,2,1706-03762_attention-is-all-you-need.pdf,1,1706-03762_attention-is-all-you-need_p001.png
+text,Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,3,1706-03762_attention-is-all-you-need.pdf,10,1706-03762_attention-is-all-you-need_p010.png
+text,Q2,How many parameters does GPT-3 have?,1,2005-11401_rag.pdf,19,2005-11401_rag_p019.png
+text,Q2,How many parameters does GPT-3 have?,2,2203-02155_instructgpt.pdf,3,2203-02155_instructgpt_p003.png
+text,Q2,How many parameters does GPT-3 have?,3,2106-09685_lora.pdf,8,2106-09685_lora_p008.png
+text,Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",1,2005-11401_rag.pdf,19,2005-11401_rag_p019.png
+text,Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",2,2302-13971_llama.pdf,1,2302-13971_llama_p001.png
+text,Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",3,2307-03172_lost-in-the-middle.pdf,16,2307-03172_lost-in-the-middle_p016.png
+text,Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",1,2305-14314_qlora.pdf,22,2305-14314_qlora_p022.png
+text,Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",2,2106-09685_lora.pdf,21,2106-09685_lora_p021.png
+text,Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",3,2305-14314_qlora.pdf,3,2305-14314_qlora_p003.png
+text,Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",1,2401-04088_mixtral.pdf,1,2401-04088_mixtral_p001.png
+text,Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",2,2401-04088_mixtral.pdf,4,2401-04088_mixtral_p004.png
+text,Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",3,2401-04088_mixtral.pdf,8,2401-04088_mixtral_p008.png
+text,Q13,How many image-text pairs was CLIP trained on?,1,2103-00020_clip.pdf,4,2103-00020_clip_p004.png
+text,Q13,How many image-text pairs was CLIP trained on?,2,2103-00020_clip.pdf,26,2103-00020_clip_p026.png
+text,Q13,How many image-text pairs was CLIP trained on?,3,2103-00020_clip.pdf,20,2103-00020_clip_p020.png
+text,Q14,How many subjects does the MMLU benchmark cover?,1,2009-03300_mmlu.pdf,4,2009-03300_mmlu_p004.png
+text,Q14,How many subjects does the MMLU benchmark cover?,2,2009-03300_mmlu.pdf,3,2009-03300_mmlu_p003.png
+text,Q14,How many subjects does the MMLU benchmark cover?,3,2009-03300_mmlu.pdf,2,2009-03300_mmlu_p002.png
+text,Q15,"What does DPR stand for, and what are its two encoders?",1,2004-04906_dpr.pdf,5,2004-04906_dpr_p005.png
+text,Q15,"What does DPR stand for, and what are its two encoders?",2,2407-01449_colpali.pdf,25,2407-01449_colpali_p025.png
+text,Q15,"What does DPR stand for, and what are its two encoders?",3,2004-04906_dpr.pdf,9,2004-04906_dpr_p009.png
+text,Q17,What are BERT's two pretraining tasks?,1,2004-04906_dpr.pdf,8,2004-04906_dpr_p008.png
+text,Q17,What are BERT's two pretraining tasks?,2,2009-03300_mmlu.pdf,12,2009-03300_mmlu_p012.png
+text,Q17,What are BERT's two pretraining tasks?,3,1810-04805_bert.pdf,3,1810-04805_bert_p003.png
+text,Q20,"What did ""Lost in the Middle"" find about document position?",1,2307-03172_lost-in-the-middle.pdf,1,2307-03172_lost-in-the-middle_p001.png
+text,Q20,"What did ""Lost in the Middle"" find about document position?",2,2307-03172_lost-in-the-middle.pdf,3,2307-03172_lost-in-the-middle_p003.png
+text,Q20,"What did ""Lost in the Middle"" find about document position?",3,2307-03172_lost-in-the-middle.pdf,15,2307-03172_lost-in-the-middle_p015.png
+hybrid,Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,1,1706-03762_attention-is-all-you-need.pdf,8,1706-03762_attention-is-all-you-need_p008.png
+hybrid,Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,2,1706-03762_attention-is-all-you-need.pdf,1,1706-03762_attention-is-all-you-need_p001.png
+hybrid,Q1,What BLEU score did the Transformer achieve on WMT 2014 English-to-German?,3,1706-03762_attention-is-all-you-need.pdf,10,1706-03762_attention-is-all-you-need_p010.png
+hybrid,Q2,How many parameters does GPT-3 have?,1,2106-09685_lora.pdf,8,2106-09685_lora_p008.png
+hybrid,Q2,How many parameters does GPT-3 have?,2,2009-03300_mmlu.pdf,12,2009-03300_mmlu_p012.png
+hybrid,Q2,How many parameters does GPT-3 have?,3,2005-14165_gpt3.pdf,14,2005-14165_gpt3_p014.png
+hybrid,Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",1,2302-13971_llama.pdf,1,2302-13971_llama_p001.png
+hybrid,Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",2,2302-13971_llama.pdf,3,2302-13971_llama_p003.png
+hybrid,Q6,"How many parameters does LLaMA's largest model have, and on how many tokens was it trained?",3,2307-03172_lost-in-the-middle.pdf,16,2307-03172_lost-in-the-middle_p016.png
+hybrid,Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",1,2305-14314_qlora.pdf,22,2305-14314_qlora_p022.png
+hybrid,Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",2,2106-09685_lora.pdf,21,2106-09685_lora_p021.png
+hybrid,Q9,"What range of LoRA ranks did the LoRA paper test, and what did it find?",3,2305-14314_qlora.pdf,3,2305-14314_qlora_p003.png
+hybrid,Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",1,2401-04088_mixtral.pdf,1,2401-04088_mixtral_p001.png
+hybrid,Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",2,2401-04088_mixtral.pdf,4,2401-04088_mixtral_p004.png
+hybrid,Q12,"Mixtral 8x7B: how many experts per layer, how many active per token, and how many total vs active parameters?",3,2401-04088_mixtral.pdf,8,2401-04088_mixtral_p008.png
+hybrid,Q13,How many image-text pairs was CLIP trained on?,1,2103-00020_clip.pdf,20,2103-00020_clip_p020.png
+hybrid,Q13,How many image-text pairs was CLIP trained on?,2,2103-00020_clip.pdf,26,2103-00020_clip_p026.png
+hybrid,Q13,How many image-text pairs was CLIP trained on?,3,2103-00020_clip.pdf,4,2103-00020_clip_p004.png
+hybrid,Q14,How many subjects does the MMLU benchmark cover?,1,2210-11416_flan.pdf,7,2210-11416_flan_p007.png
+hybrid,Q14,How many subjects does the MMLU benchmark cover?,2,2401-04088_mixtral.pdf,5,2401-04088_mixtral_p005.png
+hybrid,Q14,How many subjects does the MMLU benchmark cover?,3,2305-14314_qlora.pdf,8,2305-14314_qlora_p008.png
+hybrid,Q15,"What does DPR stand for, and what are its two encoders?",1,2004-04906_dpr.pdf,5,2004-04906_dpr_p005.png
+hybrid,Q15,"What does DPR stand for, and what are its two encoders?",2,2004-04906_dpr.pdf,3,2004-04906_dpr_p003.png
+hybrid,Q15,"What does DPR stand for, and what are its two encoders?",3,2004-04906_dpr.pdf,2,2004-04906_dpr_p002.png
+hybrid,Q17,What are BERT's two pretraining tasks?,1,1810-04805_bert.pdf,3,1810-04805_bert_p003.png
+hybrid,Q17,What are BERT's two pretraining tasks?,2,2407-01449_colpali.pdf,23,2407-01449_colpali_p023.png
+hybrid,Q17,What are BERT's two pretraining tasks?,3,1810-04805_bert.pdf,1,1810-04805_bert_p001.png
+hybrid,Q20,"What did ""Lost in the Middle"" find about document position?",1,2307-03172_lost-in-the-middle.pdf,1,2307-03172_lost-in-the-middle_p001.png
+hybrid,Q20,"What did ""Lost in the Middle"" find about document position?",2,2307-03172_lost-in-the-middle.pdf,3,2307-03172_lost-in-the-middle_p003.png
+hybrid,Q20,"What did ""Lost in the Middle"" find about document position?",3,2307-03172_lost-in-the-middle.pdf,2,2307-03172_lost-in-the-middle_p002.png
