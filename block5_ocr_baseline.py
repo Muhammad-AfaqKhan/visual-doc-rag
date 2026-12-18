@@ -45,6 +45,16 @@ DOCS_DIR = Path("docs")
 K = 5
 
 
+def make_vectorizer():
+    # shared with eval_v2/text_rankings_full.py so both rank the same way
+    return TfidfVectorizer(
+        ngram_range=(1, 2),
+        token_pattern=r"(?u)\b\w+\b",  # keep short tokens/numbers (175B, 28, Q9...)
+        sublinear_tf=True,
+        stop_words="english",
+    )
+
+
 def main():
     pdfs = sorted(DOCS_DIR.glob("*.pdf"))
     print(f"{len(pdfs)} PDFs")
@@ -58,12 +68,7 @@ def main():
             page_texts.append(page.get_text())
     print(f"{len(page_texts)} pages")
 
-    vectorizer = TfidfVectorizer(
-        ngram_range=(1, 2),
-        token_pattern=r"(?u)\b\w+\b",  # keep short tokens/numbers (175B, 28, Q9...)
-        sublinear_tf=True,
-        stop_words="english",
-    )
+    vectorizer = make_vectorizer()
     matrix = vectorizer.fit_transform(page_texts)
     print(f"TF-IDF matrix: {matrix.shape[0]} pages x {matrix.shape[1]} terms")
 
