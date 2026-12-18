@@ -1,5 +1,7 @@
 # Evaluation summary: Visual Document RAG (v1)
 
+> Note: the simulated hybrid number below is superseded by the three-system evaluation in eval_v2/eval_summary_v2.md.
+
 Setup: 22 papers, 672 pages. 10 seed questions with known answers and a known
 "home paper" each. Retrieval scored at paper level (was the home paper in the
 top k?). Answers produced by Qwen2.5-VL-7B (4-bit) reading the top-3 retrieved

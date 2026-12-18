@@ -1,10 +1,10 @@
-# Block 5 - OCR-text baseline (runs locally in D:\visual-doc-rag)
+# Block 5 - text baseline (runs locally in D:\visual-doc-rag)
 # Same 10 questions as Block 3, but retrieval = TF-IDF over extracted page text.
 # Output: baseline_results.csv / .json with the same columns as search_results.csv.
-# Born-digital papers, so "OCR" here = the text layer PyMuPDF extracts per page.
+# Born-digital papers, so the text is the PDF text layer PyMuPDF extracts per page.
 #
 # Run once first:  uv pip install pymupdf scikit-learn
-# Run:              python block5_ocr_baseline.py
+# Run:              python block5_text_baseline.py
 
 import csv
 import json

@@ -1,5 +1,5 @@
 # Step 1 of the three-system eval - TF-IDF full rankings (local CPU)
-# Same 10 questions and the same vectorizer as block5_ocr_baseline.py,
+# Same 10 questions and the same vectorizer as block5_text_baseline.py,
 # but saves the ranking of ALL 672 pages per question, not just the top 5.
 # Output: eval_v2/text_rankings_full.csv (10 questions x 672 pages = 6720 rows)
 #
@@ -17,7 +17,7 @@ from sklearn.metrics.pairwise import cosine_similarity
 
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO))
-from block5_ocr_baseline import QUESTIONS, make_vectorizer  # noqa: E402
+from block5_text_baseline import QUESTIONS, make_vectorizer  # noqa: E402
 
 DOCS_DIR = REPO / "docs"
 OUT_CSV = REPO / "eval_v2" / "text_rankings_full.csv"

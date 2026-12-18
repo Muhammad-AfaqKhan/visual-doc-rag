@@ -25,7 +25,7 @@ TOP_ROWS = 5
 VISUAL_RANKS = 50
 TEXT_RANKS = 672
 
-# home paper per question, same mapping as block6_eval.py / block5_ocr_baseline.py
+# home paper per question, same mapping as block6_eval.py / block5_text_baseline.py
 EXPECTED = {
     "Q1": "1706-03762_attention-is-all-you-need.pdf",
     "Q2": "2005-14165_gpt3.pdf",
