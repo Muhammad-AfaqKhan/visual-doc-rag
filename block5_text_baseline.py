@@ -1,10 +1,6 @@
-# Block 5 - text baseline (runs locally in D:\visual-doc-rag)
-# Same 10 questions as Block 3, but retrieval = TF-IDF over extracted page text.
-# Output: baseline_results.csv / .json with the same columns as search_results.csv.
-# Born-digital papers, so the text is the PDF text layer PyMuPDF extracts per page.
-#
-# Run once first:  uv pip install pymupdf scikit-learn
-# Run:              python block5_text_baseline.py
+# TF-IDF baseline over the PDF text layer.
+# Outputs: baseline_results.csv, baseline_results.json
+# Run: python block5_text_baseline.py
 
 import csv
 import json
@@ -27,7 +23,7 @@ QUESTIONS = [
     ("Q20", 'What did "Lost in the Middle" find about document position?'),
 ]
 
-# home paper per question (from the eval bank) for the instant hit-rate read
+# home paper per question
 EXPECTED = {
     "Q1": "1706-03762_attention-is-all-you-need.pdf",
     "Q2": "2005-14165_gpt3.pdf",

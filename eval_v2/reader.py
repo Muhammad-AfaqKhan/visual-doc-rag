@@ -1,10 +1,5 @@
-# Step 5 of the three-system eval - Qwen2.5-VL reader, extracted from Block 4
-# Same model, 4-bit load, processor limits, page labels and message layout.
-# Differences from Block 4 (all disclosed in the step plan):
-#   - do_sample=False made explicit (Block 4 left sampling unset)
-#   - the prompt comes from prompt.txt instead of an inline f-string
-#   - pages arrive as PNG images loaded with PIL, not rendered from PDFs
-#   - no answer storage here; run_reader.py persists each row
+# Qwen2.5-VL reader for the page images.
+# The prompt is loaded from prompt.txt. Generation is deterministic.
 
 import hashlib
 from pathlib import Path
@@ -36,7 +31,7 @@ def load_model():
 
 
 def load_page(image_path):
-    # pages arrive as rendered PNGs; Block 4 rendered them from PDFs instead
+    # pages arrive as rendered PNGs
     return Image.open(image_path).convert("RGB")
 
 
@@ -44,7 +39,7 @@ def answer_question(model, processor, question, pages):
     # pages: list of (file, page, image_path), already in rank order
     from qwen_vl_utils import process_vision_info
 
-    # rstrip the file's trailing newline: Block 4's prompt had none
+    # rstrip the file's trailing newline: the prompt has none
     prompt = PROMPT_FILE.read_text().rstrip("\n").format(question=question)
     labels = [f"{f} page {p}" for f, p, _ in pages]
     content = []

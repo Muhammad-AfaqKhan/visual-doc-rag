@@ -1,18 +1,10 @@
-# Step 2 of the three-system eval - visual rankings at k=50
-# Runs in Colab on a T4 GPU, not locally:
-#   1. choose a T4 runtime (Runtime > Change runtime type > T4 GPU)
-#   2. !pip install -q byaldi
-#   3. !pip uninstall -y torchao
-#   4. upload full_library_index.zip and search_results.csv next to this script
-#   5. python visual_rankings_k50.py
-#
-# Loads the saved Block 2 index exactly as Block 3 did, searches the same 10
-# questions at k=50, and saves the top 50 pages per question with full-precision
-# scores to visual_rankings_k50.csv (next to this script).
-#
-# Acceptance: the top 5 per question must match search_results.csv exactly on
-# q_id, rank, doc_id, file, page and score rounded to 2 dp. Any mismatch,
-# including a tie-order difference, is printed and exits non-zero.
+# Visual rankings at k=50 for the 10 evaluation questions.
+# Run in Colab on a T4 GPU:
+#   !pip install -q byaldi
+#   !pip uninstall -y torchao
+# Upload full_library_index.zip and search_results.csv next to this script,
+# then run: python visual_rankings_k50.py
+# Output: visual_rankings_k50.csv
 
 import csv
 import sys
@@ -61,7 +53,7 @@ QUESTIONS = [
 
 
 def load_reference(path):
-    # the saved Block 3 output: q_id/question pairs (in file order) + top-5 rows
+    # saved search results: q_id/question pairs (in file order) + top-5 rows
     pairs, top = [], {}
     with open(path, newline="") as f:
         for r in csv.DictReader(f):

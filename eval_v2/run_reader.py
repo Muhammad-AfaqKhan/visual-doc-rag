@@ -1,19 +1,8 @@
-# Step 5 of the three-system eval - run the reader for text + hybrid in Colab
-#
-# Colab setup (T4 GPU runtime):
-#   1. Runtime > Change runtime type > T4 GPU
-#   2. !pip install -q -U transformers accelerate bitsandbytes qwen-vl-utils pymupdf
-#   3. Upload pages.zip, reader.py, prompt.txt, run_reader.py
-#   4. !python run_reader.py
-#
-# The JSONL lives on the local Colab disk, so outputs must be downloaded
-# before the session ends (a reconnect keeps the disk, a new runtime drops it).
-#
-# Runs text then hybrid sequentially in one session (20 answers), images in
-# rank order. Each answer is appended to the JSONL immediately, so a
-# re-run skips answered (system, q_id) pairs.
-# When all 20 are answered it writes answers_baseline.json and answers_hybrid.json
-# (same schema as answers.json) next to the raw JSONL, for download.
+# Run the reader on the text and hybrid pages in Colab (T4 GPU).
+#   !pip install -q -U transformers accelerate bitsandbytes qwen-vl-utils pymupdf
+# Upload pages.zip, reader.py, prompt.txt and run_reader.py, then run:
+#   !python run_reader.py
+# Download the JSON and JSONL outputs before the session ends.
 
 import csv
 import json

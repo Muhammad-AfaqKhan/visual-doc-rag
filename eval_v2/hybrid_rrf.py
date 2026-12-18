@@ -1,13 +1,7 @@
-# Step 3 of the three-system eval - live hybrid RRF
-# Fuses the two saved rankings with reciprocal rank fusion:
-#   eval_v2/visual_rankings_k50.csv (visual top-50, ColPali)
-#   eval_v2/text_rankings_full.csv  (text full ranking, TF-IDF; sliced to top-50)
-# Equal depth, c = 60: rrf = sum of 1/(60 + rank) over the lists a page is in.
-# Tie-break: best individual rank, then file, then page.
-# Output: eval_v2/hybrid_results.csv, top 5 per question (50 rows).
-#
-# Paths are resolved from this script's folder, so any working directory works.
-# Run:  python eval_v2/hybrid_rrf.py
+# Fuse the visual and TF-IDF rankings with reciprocal rank fusion.
+# Inputs: visual_rankings_k50.csv, text_rankings_full.csv
+# Output: hybrid_results.csv
+# Run: python eval_v2/hybrid_rrf.py
 
 import csv
 import sys

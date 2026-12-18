@@ -1,9 +1,6 @@
-# Step 7 of the three-system eval - unified scoring
-# Reads the committed results and grades, checks the paper-level hit rates
-# and answer tallies against the expected numbers, and writes
-# eval_v2/eval_summary_v2.md. Paths are relative to this script's folder.
-#
-# Run:  python eval_v2/eval_all.py
+# Score the visual, text and hybrid results.
+# Output: eval_v2/eval_summary_v2.md
+# Run: python eval_v2/eval_all.py
 
 import csv
 import sys
@@ -41,7 +38,7 @@ EXPECTED = {
     "Q20": "2307-03172_lost-in-the-middle.pdf",
 }
 
-# what the data must show; a mismatch stops the run, nothing is tuned
+# expected results
 EXPECTED_HITS = {"visual": {1: 9, 3: 9, 5: 9},
                  "text": {1: 6, 3: 9, 5: 9},
                  "hybrid": {1: 7, 3: 9, 5: 9}}

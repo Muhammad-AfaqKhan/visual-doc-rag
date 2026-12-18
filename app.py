@@ -1,12 +1,6 @@
-# Visual Document RAG - demo
-# Tab 1 replays the evaluated visual pipeline (ColPali search on a Colab T4,
-# Qwen2.5-VL answers) from the saved result files - the numbers and answers are
-# the real Block 3/4 outputs, page images are rendered live from the PDFs.
-# Tab 2 runs the TF-IDF text baseline live for any question you type.
-#
-# Colours come from .streamlit/config.toml.
-# Without that file Streamlit follows the OS dark theme and paints the tabs
-# and input boxes near-black on this light page.
+# Visual Document RAG demo.
+# Tab 1 shows the evaluated visual results. Tab 2 runs TF-IDF search live.
+# Theme colours are set in .streamlit/config.toml.
 
 import csv
 import json
@@ -18,9 +12,7 @@ import streamlit as st
 
 st.set_page_config(page_title="Visual Document RAG", layout="wide")
 
-# "reading room" styling: warm paper ground, ink text, a serif for headings
-# and quoted answers, a humanist sans for controls, one viridian accent, and
-# hairline rules instead of card shadows.
+# "reading room" styling: warm paper, ink text, serif headings, one green accent.
 st.markdown(
     """
     <style>

@@ -1,4 +1,4 @@
-# Download the 22 landmark AI papers for Project #1 into a docs/ folder.
+# Download the 22 papers into docs/.
 
 
 import argparse
@@ -36,8 +36,7 @@ def make_ssl_context() -> ssl.SSLContext:
 
 SSL_CONTEXT = make_ssl_context()
 
-# (arXiv ID, short name) — the short name becomes part of the file name,
-# so citations like "the Attention paper" are easy to find later.
+# (arXiv ID, short name)
 PAPERS = [
     ("1706.03762", "attention-is-all-you-need"),
     ("1810.04805", "bert"),
@@ -71,7 +70,6 @@ def download_one(arxiv_id: str, short_name: str) -> bool:
     file_name = f"{arxiv_id.replace('.', '-')}_{short_name}.pdf"
     file_path = DOCS_FOLDER / file_name
 
-    # Skip it if a real PDF is already there (makes re-running safe).
     if file_path.exists() and file_path.stat().st_size > 10_000:
         print(f"  already there, skipping: {file_name}")
         return True
@@ -83,7 +81,6 @@ def download_one(arxiv_id: str, short_name: str) -> bool:
         with urllib.request.urlopen(request, context=SSL_CONTEXT) as response:
             data = response.read()
     except urllib.error.URLError as error:
-        # One clean line instead of a page-long traceback.
         print(f"    FAILED: {error.reason}")
         return False
 

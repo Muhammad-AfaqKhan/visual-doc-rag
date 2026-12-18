@@ -1,7 +1,5 @@
-# Block 6 - eval table (runs locally in D:\visual-doc-rag)
-# Needs in this folder: search_results.csv (visual), baseline_results.csv (text),
-# answers.json (Block 4). Prints the comparison tables + hybrid simulation +
-# draft answer verdicts. No installs beyond Block 5's (pypdf used in Part B).
+# Print the original visual/text comparison and simulated hybrid results.
+# Inputs: search_results.csv, baseline_results.csv, answers.json
 
 import csv
 import json

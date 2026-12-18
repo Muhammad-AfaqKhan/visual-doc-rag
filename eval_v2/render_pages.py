@@ -1,13 +1,6 @@
-# Step 4 of the three-system eval - render reader pages (runs locally)
-# Takes the top-3 pages per question for two systems:
-#   text:   eval_v2/text_rankings_full.csv ranks 1-3
-#   hybrid: eval_v2/hybrid_results.csv      ranks 1-3
-# (60 slots; the visual answers already exist and are not re-run)
-# and renders each unique (file, page) once from docs/<file> at dpi=130,
-# with the same render call as Block 4. PDF text is never printed.
-#
-# Outputs: eval_v2/pages/*.png, eval_v2/manifest.csv, eval_v2/pages.zip
-# Run:     python eval_v2/render_pages.py
+# Render the top-3 text and hybrid pages for each question.
+# Outputs: eval_v2/pages/, eval_v2/manifest.csv, eval_v2/pages.zip
+# Run: python eval_v2/render_pages.py
 
 import csv
 import sys
@@ -78,7 +71,7 @@ def clear_stale_pngs():
 
 
 def render_page(doc, page_num, dpi=DPI):
-    # same call as Block 4's render_page; page numbers are 1-based
+    # page numbers are 1-based
     pix = doc[page_num - 1].get_pixmap(dpi=dpi)
     return Image.frombytes("RGB", [pix.width, pix.height], pix.samples)
 

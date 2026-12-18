@@ -1,12 +1,7 @@
-# Step 1 of the three-system eval - TF-IDF full rankings (local CPU)
-# Same 10 questions and the same vectorizer as block5_text_baseline.py,
-# but saves the ranking of ALL 672 pages per question, not just the top 5.
-# Output: eval_v2/text_rankings_full.csv (10 questions x 672 pages = 6720 rows)
-#
-# Acceptance: the top 5 per question must match baseline_results.csv exactly
-# (q_id, rank, doc_id, file, page, score rounded to 4 dp). Any mismatch stops.
-#
-# Run from the repo root:  python eval_v2/text_rankings_full.py
+# TF-IDF rankings for all 672 pages, using the same questions and
+# vectorizer as block5_text_baseline.py.
+# Output: eval_v2/text_rankings_full.csv
+# Run: python eval_v2/text_rankings_full.py
 
 import csv
 import sys
